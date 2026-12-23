@@ -1,1186 +1,347 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Abhishake Gupta | Staff Engineer · Forward Deployed Engineer</title>
-  <meta name="description" content="Abhishake Gupta — Staff Engineer & Forward Deployed Engineer (12+ Yrs) specializing in AI-native systems, Python, FastAPI, AWS, distributed platforms, embedded across 35+ enterprise clients." />
-  <meta name="keywords" content="Abhishake Gupta, Staff Engineer, Forward Deployed Engineer, FDE, Python, FastAPI, Flask, Django, LangChain, Microservices, REST APIs, Docker, Kubernetes, AI-native" />
-  <meta name="google-site-verification" content="7Sv0LsT-Q_7OW4Qced1gib57SI1DunOi0Jct0wX2kKk" />
-  <meta name="google-site-verification" content="vXVeto76DAhpAde1cnPaxVZhbjx43ITHZEcD_m5MWWs" />
-  <link rel="canonical" href="https://abhishakegupta91.github.io/" />
-
-  <!-- Open Graph / LinkedIn / Twitter -->
-  <meta property="og:type" content="profile" />
-  <meta property="og:url" content="https://abhishakegupta91.github.io/" />
-  <meta property="og:title" content="Abhishake Gupta | Staff Engineer · Forward Deployed Engineer" />
-  <meta property="og:description" content="Staff Engineer and FDE with 12+ years building AI-native distributed systems. Embedded across 35+ enterprise clients. Python, LangChain, RAG, FastAPI, AWS." />
-  <meta property="og:image" content="https://abhishakegupta91.github.io/images/ProfilePic.jpeg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:site" content="@letspython3x" />
-  <meta name="twitter:title" content="Abhishake Gupta | Staff Engineer · FDE" />
-  <meta name="twitter:description" content="Staff Engineer and FDE with 12+ years building AI-native distributed systems — 35+ enterprise clients, 99% latency wins, LangChain/RAG/MCP." />
-  <meta name="twitter:image" content="https://abhishakegupta91.github.io/images/ProfilePic.jpeg" />
-
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
-  <link rel="shortcut icon" href="/favicon.svg" />
-
-  <link rel="icon" href="/images/profilePic-thumbnail.jpg" type="image/jpeg" />
-  <link rel="apple-touch-icon" href="/images/profilePic-thumbnail.jpg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-          },
-          colors: {
-            navy: { 900: '#0F172A', 800: '#1E293B' },
-            accent: '#06B6D4',
-          },
-        },
-      },
-    };
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhishake Gupta, AI solutions and backend engineering lead</title>
+<meta name="description" content="Senior backend engineer and technical lead with 12+ years in distributed systems. I modernize high-volume platforms and put AI agents into production for enterprise clients.">
+<meta name="google-site-verification" content="7Sv0LsT-Q_7OW4Qced1gib57SI1DunOi0Jct0wX2kKk">
+<meta name="google-site-verification" content="vXVeto76DAhpAde1cnPaxVZhbjx43ITHZEcD_m5MWWs">
+<link rel="canonical" href="https://abhishakegupta91.github.io/">
+<meta name="theme-color" content="#0a120d">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://abhishakegupta91.github.io/">
+<meta property="og:title" content="Abhishake Gupta: I make slow systems fast, and put AI agents to work in production">
+<meta property="og:description" content="Senior backend engineer and technical lead. Menu sync from 40 minutes to 3 seconds. 48 of 48 agent-written fixes deployed.">
+<meta property="og:image" content="https://abhishakegupta91.github.io/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@letspython3x">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/touch-icon.png">
+<link rel="preload" href="/assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/assets/speaking.jpg">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Abhishake Gupta","url":"https://abhishakegupta91.github.io/","image":"https://abhishakegupta91.github.io/assets/abhishake-gupta.jpg","jobTitle":"Senior Backend Engineer","worksFor":{"@type":"Organization","name":"Checkmate"},"alumniOf":"Bhagwan Parshuram Institute of Technology","knowsAbout":["AI agents","Distributed systems","Python","Solution architecture","Forward deployed engineering"],"sameAs":["https://github.com/abhishakegupta91","https://www.linkedin.com/in/abhishake-gupta/","https://stackoverflow.com/users/3940406/abhishake-gupta"]}
+</script>
 </head>
-
-<body class="font-sans text-slate-900 bg-white antialiased text-xl">
-
-  <!-- Skip Link -->
-  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-xl focus:bg-white focus:px-4 focus:py-2 focus:shadow">Skip to content</a>
-
-  <!-- Header & Navigation -->
-  <header class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur border-b border-white/10">
-    <div class="mx-auto max-w-screen-2xl px-4 sm:px-6">
-      <div class="flex h-16 items-center justify-between">
-        <!-- Logo -->
-        <a href="#top" class="flex items-center gap-3" aria-label="Go to top">
-          <div class="grid h-9 w-9 place-items-center rounded-xl bg-white/10 text-white text-2sm font-bold ring-1 ring-white/15">AG</div>
-          <div class="leading-tight">
-            <div class="text-2sm font-semibold text-white">Abhishake Gupta</div>
-            <div class="text-xs text-white/70">Staff Engineer · FDE</div>
-          </div>
-        </a>
-
-        <!-- Desktop Nav -->
-        <nav class="hidden md:block" aria-label="Primary">
-          <ul class="flex items-center gap-6 text-2sm font-medium text-white/80">
-            <li><a class="hover:text-white transition" href="#about">About</a></li>
-            <li><a class="hover:text-white transition" href="#experience">Experience</a></li>
-            <li><a class="hover:text-white transition" href="#skills">Skills</a></li>
-            <li><a class="hover:text-white transition" href="#ai-tools">AI Tools</a></li>
-            <li><a class="hover:text-white transition" href="#education">Education</a></li>
-            <li><a class="hover:text-white transition" href="#certifications">Certifications</a></li>
-            <li><a class="hover:text-white transition" href="#projects">Projects</a></li>
-            <li><a class="hover:text-white transition" href="#open-source">Open Source</a></li>
-            <li><a class="hover:text-white transition" href="#posts">Posts</a></li>
-          </ul>
-        </nav>
-
-        <!-- CTA + Mobile Toggle -->
-        <div class="flex items-center gap-3">
-          <a href="#contact" class="hidden sm:inline-flex items-center justify-center rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 transition hover:brightness-95" aria-label="Contact Me">Contact Me</a>
-          <button id="mobileMenuBtn" type="button" class="inline-flex items-center justify-center rounded-xl bg-white/10 p-2 text-white ring-1 ring-white/15 md:hidden" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
-            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-          </button>
-        </div>
-      </div>
-
-      <!-- Mobile Menu -->
-      <div id="mobileMenu" class="hidden border-t border-white/10 pb-4 md:hidden">
-        <nav aria-label="Mobile">
-          <ul class="grid gap-2 pt-4 text-2sm font-medium text-white/85">
-            <li><a class="block rounded-xl px-3 py-2 hover:bg-white/10" href="#about">About</a></li>
-            <li><a class="block rounded-xl px-3 py-2 hover:bg-white/10" href="#experience">Experience</a></li>
-            <li><a class="block rounded-xl px-3 py-2 hover:bg-white/10" href="#skills">Skills</a></li>
-            <li><a class="block rounded-xl px-3 py-2 hover:bg-white/10" href="#education">Education</a></li>
-            <li><a class="block rounded-xl px-3 py-2 hover:bg-white/10" href="#certifications">Certifications</a></li>
-            <li><a class="block rounded-xl px-3 py-2 hover:bg-white/10" href="#projects">Projects</a></li>
-            <li><a class="block rounded-xl px-3 py-2 hover:bg-white/10" href="#open-source">Open Source</a></li>
-            <li><a class="block rounded-xl px-3 py-2 hover:bg-white/10" href="#posts">Posts</a></li>
-          </ul>
-        </nav>
-        <div class="pt-4">
-          <a href="#contact" class="inline-flex w-full items-center justify-center rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 transition hover:brightness-95">Contact Me</a>
-        </div>
-      </div>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" class="ah"/></marker></defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="name" href="#main">Abhishake Gupta</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#systems">Systems</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#teaching">Teaching</a></li><li><a href="#writing">Writing</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
+<main id="main">
+<div class="hero"><div class="photo"><img src="assets/speaking.jpg" width="570" height="760" alt="Abhishake Gupta giving a talk on stage, microphone in hand"></div>
+  <div class="wrap intro">
+    <div>
+      <p class="hi">Hi, I'm Abhishake Gupta.</p>
+      <h1>I make slow systems fast, and put AI agents to work in production.</h1>
+      <p>Senior backend engineer and technical lead with 12+ years in distributed systems. I work directly with enterprise clients, from the first requirement to the system running live.</p>
+      <div class="actions"><a class="btn" href="assets/Abhishake-Gupta-Resume.pdf">View resume</a><a class="btn plain" href="#contact">Get in touch</a><a class="btn plain" href="https://www.linkedin.com/in/abhishake-gupta/">LinkedIn</a></div>
     </div>
-  </header>
-
-  <!-- Main Content -->
-  <main id="main">
-
-    <!-- Hero -->
-    <section id="top" class="relative overflow-hidden bg-navy-900">
-      <!-- subtle grid texture -->
-      <div class="pointer-events-none absolute inset-0" style="background-image:radial-gradient(circle at 1px 1px, rgba(255,255,255,0.04) 1px, transparent 0);background-size:32px 32px;"></div>
-      <!-- accent glow blobs -->
-      <div class="pointer-events-none absolute -top-40 -right-40 h-96 w-96 rounded-full bg-accent/10 blur-3xl"></div>
-      <div class="pointer-events-none absolute -bottom-32 -left-32 h-80 w-80 rounded-full bg-accent/8 blur-3xl"></div>
-
-      <div class="relative mx-auto max-w-screen-2xl px-4 py-20 sm:px-6 sm:py-28">
-        <div class="grid items-center gap-12 lg:grid-cols-12">
-
-          <!-- Text -->
-          <div class="hero-text lg:col-span-7 space-y-6">
-            <div class="flex flex-wrap items-center gap-2">
-              <span class="rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-xs font-semibold text-accent">#OpenToWork</span>
-              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-white/60">FDE · Staff Engineer</span>
-              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-white/60">Open Source · nselib</span>
-              <span class="rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-white/60">Intraday Trader</span>
-            </div>
-
-            <div>
-              <p class="text-sm font-semibold uppercase tracking-widest text-accent">Staff Engineer · Forward Deployed Engineer</p>
-              <h1 class="mt-2 text-5xl font-bold tracking-tight text-white sm:text-6xl">Abhishake<br>Gupta</h1>
-            </div>
-
-            <p class="max-w-2xl text-lg leading-relaxed text-white/70">
-              12+ years building distributed systems — embedded across <strong class="text-white font-semibold">35+ enterprise clients</strong>, coordinating 10+ engineers, and owning incident response end-to-end. I establish AI-native engineering standards, not just use AI tools: context engines, PII safety hooks, and LLM-orchestrated release automation that delivered a <strong class="text-white font-semibold">99% latency reduction</strong> and a <strong class="text-white font-semibold">5–7× compound productivity edge</strong>.
-            </p>
-
-            <div class="flex flex-wrap gap-2 text-xs font-medium text-white/50">
-              <span class="rounded-lg bg-white/5 px-2.5 py-1">Python</span>
-              <span class="rounded-lg bg-white/5 px-2.5 py-1">AWS</span>
-              <span class="rounded-lg bg-white/5 px-2.5 py-1">FastAPI</span>
-              <span class="rounded-lg bg-white/5 px-2.5 py-1">LangChain · RAG</span>
-              <span class="rounded-lg bg-white/5 px-2.5 py-1">TypeScript · Next.js</span>
-              <span class="rounded-lg bg-white/5 px-2.5 py-1">Docker / K8s</span>
-              <span class="rounded-lg bg-white/5 px-2.5 py-1">Claude SDK · MCP</span>
-            </div>
-
-            <div class="flex flex-wrap gap-3 pt-2">
-              <a href="#contact" class="inline-flex items-center justify-center rounded-2xl bg-accent px-6 py-3 text-sm font-semibold text-slate-900 shadow-lg transition hover:brightness-105 hover:shadow-accent/30">Contact Me</a>
-              <a href="/assests/FDE%20CV%20Abhishake%20Gupta.pdf" download="Abhishake-Gupta-FDE-CV.pdf" class="inline-flex items-center justify-center rounded-2xl border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">Download CV</a>
-              <a href="https://www.linkedin.com/in/abhishake-gupta/" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-2xl border border-white/20 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">LinkedIn →</a>
-            </div>
-
-            <dl class="grid grid-cols-3 gap-4 sm:max-w-lg pt-2">
-              <div class="rounded-2xl border border-white/10 bg-white/5 p-4 text-center">
-                <dd class="text-2xl font-bold text-white"><span id="experience-years">12</span>+ Yrs</dd>
-                <dt class="mt-1 text-xs text-white/50">Experience</dt>
-              </div>
-              <div class="rounded-2xl border border-white/10 bg-white/5 p-4 text-center">
-                <dd class="text-2xl font-bold text-accent">5–7×</dd>
-                <dt class="mt-1 text-xs text-white/50">AI Productivity</dt>
-              </div>
-              <div class="rounded-2xl border border-white/10 bg-white/5 p-4 text-center">
-                <dd class="text-2xl font-bold text-white">35+</dd>
-                <dt class="mt-1 text-xs text-white/50">Clients</dt>
-              </div>
-            </dl>
-          </div>
-
-          <!-- Image -->
-          <div class="hero-image lg:col-span-5 flex justify-center">
-            <div class="relative w-full max-w-sm">
-              <!-- ambient glow behind card -->
-              <div class="absolute -inset-4 rounded-3xl bg-accent/10 blur-3xl"></div>
-              <div class="relative rounded-3xl border border-white/10 bg-white/5 p-3 shadow-2xl backdrop-blur overflow-hidden">
-                <!-- portrait image — object-top crops to face/upper body -->
-                <div class="relative overflow-hidden rounded-2xl">
-                  <img src="images/ProfilePic.jpeg" alt="Abhishake Gupta"
-                    class="w-full h-80 sm:h-96 object-cover object-top" />
-                  <!-- gradient fade at bottom to mask the stage clutter -->
-                  <div class="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-t from-navy-900/80 to-transparent"></div>
-                </div>
-                <!-- caption card -->
-                <div class="mt-3 rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <p class="text-xs font-semibold text-accent">What I bring</p>
-                  <p class="mt-1 text-xs leading-relaxed text-white/70">End-to-end ownership · AI-native workflows · Systems that hold up in production.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
+    <figure class="term" id="term">
+      <figcaption>How my bug-fix agent works</figcaption>
+      <ol><li>Ticket tagged for AI</li><li>Read the logs and the code</li><li>Found the right repo</li><li>Wrote a fix</li><li>Unit tests passed</li><li>Draft pull request opened</li><li class="wait" id="gate">Waiting for an engineer</li></ol>
+      <div class="gatebox"><button class="btn" type="button" id="approve">Approve the fix</button><span role="status" id="gatesay">Nothing merges without this.</span></div>
+      <p><b>48 of 48</b> real fixes deployed,<br>each ready in about 11 minutes</p>
+    </figure>
+  </div>
+</div>
+<div class="speed"><div class="wrap" id="scale">
+  <div class="scale-head"><div><h2>Three waits I shortened</h2><p>Each pair of bars is drawn to scale, so the bright one is the real size of what's left.</p></div>
+  <button class="btn plain" id="race" type="button">Run both at the same speed</button></div>
+  <div class="race">
+        <div>
+          <h3>Syncing a menu change</h3>
+          <div class="lane was"><div class="bar" style="--w:1"></div><span>40 minutes</span></div>
+          <div class="lane now"><div class="bar" style="--w:.00125"></div><span>3 seconds</span></div>
+        </div>
+        <div>
+          <h3>Getting from a bug ticket to a tested fix</h3>
+          <div class="lane was"><div class="bar" style="--w:1"></div><span>About a day</span></div>
+          <div class="lane now"><div class="bar" style="--w:.0076"></div><span>About 11 minutes</span></div>
+        </div>
+        <div>
+          <h3>Running a security audit cycle</h3>
+          <div class="lane was"><div class="bar" style="--w:1"></div><span>30+ hours</span></div>
+          <div class="lane now"><div class="bar" style="--w:.2"></div><span>6 hours</span></div>
         </div>
       </div>
-    </section>
-
-    <!-- Recognition -->
-    <section id="recognition" class="bg-gradient-to-r from-navy-900 to-navy-800">
-      <div class="mx-auto max-w-screen-2xl px-4 py-12 sm:px-6">
-        <p class="text-xs font-semibold uppercase tracking-wider text-accent text-center mb-8">Recognition & Honours</p>
-        <div class="grid gap-6 md:grid-cols-3">
-
-          <div class="flex flex-col gap-4 sm:flex-row sm:items-start rounded-2xl bg-white/5 border border-white/10 p-6">
-            <div class="flex-shrink-0">
-              <div class="grid h-12 w-12 place-items-center rounded-xl bg-accent text-navy-900">
-                <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M15 21h-10v-2h10v2zm6-11.665l-1.571-9.335-1.97.33 1.572 9.335 1.969-.33zm-2.456 6.235l-2.866-7.21-1.849.736 2.866 7.21 1.849-.736zm-3.678 2.535l-4.707-5.723-1.511 1.244 4.707 5.723 1.511-1.244zm-4.989 1.93l-5.921-3.597-1.029 1.695 5.922 3.597 1.028-1.695zm-1.877-8.035l-6.927-.001v2h6.927v-2z"/></svg>
-              </div>
-            </div>
-            <div class="flex-1">
-              <p class="text-xs font-semibold text-accent">Stack Overflow</p>
-              <h3 class="mt-1 text-base font-bold text-white">3,090 Reputation · Top ~5%</h3>
-              <p class="mt-1 text-2sm leading-relaxed text-white/70">1 gold · 29 silver · 36 bronze badges. Contributions across Python, Django, REST APIs, and distributed systems.</p>
-              <a href="https://stackoverflow.com/users/3940406/abhishake-gupta" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1 text-2sm font-semibold text-accent hover:brightness-125 transition">View profile <span aria-hidden="true">→</span></a>
-            </div>
-          </div>
-
-          <div class="flex flex-col gap-4 sm:flex-row sm:items-start rounded-2xl bg-white/5 border border-white/10 p-6">
-            <div class="flex-shrink-0">
-              <div class="grid h-12 w-12 place-items-center rounded-xl bg-accent text-navy-900">
-                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 0 1 1.04 0l2.125 5.111a.563.563 0 0 0 .475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 0 0-.182.557l1.285 5.385a.562.562 0 0 1-.84.61l-4.725-2.885a.562.562 0 0 0-.586 0L6.982 20.54a.562.562 0 0 1-.84-.61l1.285-5.386a.562.562 0 0 0-.182-.557l-4.204-3.602a.562.562 0 0 1 .321-.988l5.518-.442a.563.563 0 0 0 .475-.345L11.48 3.5Z"/></svg>
-              </div>
-            </div>
-            <div class="flex-1">
-              <p class="text-xs font-semibold text-accent">Feb 2026 · BPIT</p>
-              <h3 class="mt-1 text-base font-bold text-white">Jury Member — Algo-Rush 2026</h3>
-              <p class="mt-1 text-2sm leading-relaxed text-white/70">Evaluated 20+ projects at my alma mater, mentored final-year developers on architecture and industry-readiness, and spoke on AI, career growth, and financial literacy.</p>
-            </div>
-          </div>
-
-          <div class="flex flex-col gap-4 sm:flex-row sm:items-start rounded-2xl bg-white/5 border border-white/10 p-6">
-            <div class="flex-shrink-0">
-              <div class="grid h-12 w-12 place-items-center rounded-xl bg-accent text-navy-900">
-                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 0 1 3 3h-15a3 3 0 0 1 3-3m9 0v-4.5A3.75 3.75 0 0 0 12.75 10.5h-.75m0 0V6.75A2.25 2.25 0 0 0 9.75 4.5h-.75a2.25 2.25 0 0 0-2.25 2.25V10.5m5.25 0H6.75m0 0A3.75 3.75 0 0 0 3 14.25v4.5"/></svg>
-              </div>
-            </div>
-            <div class="flex-1">
-              <p class="text-xs font-semibold text-accent">Oct 2025 · BPIT</p>
-              <h3 class="mt-1 text-base font-bold text-white">ECE Orientation & Induction — Guest Speaker</h3>
-              <p class="mt-1 text-2sm leading-relaxed text-white/70">Honored to speak at the ECE orientation 13 years post-graduation, sharing career insights and experiences with the incoming batch.</p>
-              <a href="https://www.linkedin.com/posts/abhishake-gupta_ece-orientationabrcumabrinduction-batch-activity-7366516044737208321-YD43" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1 text-2sm font-semibold text-accent hover:brightness-125 transition">View post <span aria-hidden="true">→</span></a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- About Me (detailed) -->
-    <section id="about" class="bg-slate-50">
-      <div class="mx-auto max-w-screen-2xl px-4 py-16 sm:px-6">
-        <h2 class="section-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">About Me</h2>
-        <div class="mt-2 max-w-6xl space-y-4 text-slate-600">
-          <p>Staff-level Software Architect and <strong>Forward Deployed Engineer</strong> with 12+ years building distributed systems and AI-native engineering platforms. Embedded across <strong>35+ enterprise clients</strong> at Checkmate — scoping per-client requirements, coordinating 10+ engineers on features and integrations, and owning incident response end-to-end on a multi-tenant platform.</p>
-          <p><strong>AI-Native Engineering:</strong> I don't just use LLMs — I establish org-wide AI engineering standards. I built <em>do-ai-context</em>, a shared AI context layer governing Claude Code usage across the engineering team: domain context files, PII/secrets safety hooks, and LLM-orchestrated release workflows. The result: triage costs cut ~$4,600/yr and release prep accelerated 5–7×.</p>
-          <div id="aboutMore" class="hidden space-y-4">
-            <p><strong>The Impact:</strong> Drove 99% reduction in menu sync latency (40m → 3s) via distributed Redis caching across 35+ restaurant brands. Reduced security audit cycles from 30+ hours to 6 hours via AI-assisted tooling. Shipped admin 2FA, per-brand password rotation, login audit trail, and breach incident response. Comfortable operating in ambiguous, fast-moving environments — translating domain problems into working software without waiting for perfect requirements.</p>
-            <p>I'm a pragmatic "fixer" who thrives in production outages and complex migrations. I've contributed to open source (<strong>nselib</strong>) and built real-time algorithmic trading systems with LLM reasoning layers using LangChain + RAG — exploring the intersection of low-latency architecture and quantitative finance.</p>
-            <p>Security focus: secure API design (principle of least privilege), secret/token management, audit logging, and access control patterns for internal and customer-facing systems. Full-stack capable: I bridge the syntax gap with AI to lead React/Next.js initiatives while maintaining senior-level architectural standards.</p>
-          </div>
-          <div>
-            <button id="aboutMoreBtn" type="button" class="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2 text-2sm font-semibold text-slate-900 shadow-sm transition hover:bg-slate-50">Read more</button>
-          </div>
-        </div>
-
-        <div class="mt-8 grid gap-6 lg:grid-cols-3">
-          <div class="card-lift rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <p class="text-2sm font-semibold text-slate-900">🚀 Forward Deployed Engineering</p>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600">Embedded across 35+ enterprise clients — scoping per-client requirements, leading cross-functional teams, rapid prototyping, and translating domain problems into working software without waiting for perfect requirements.</p>
-          </div>
-          <div class="card-lift rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <p class="text-2sm font-semibold text-slate-900">🤖 AI-native engineering</p>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600">Context engines, LLM-orchestrated release workflows, Slack-triggered AI debug agents with PII guardrails. Org-wide AI standards that cut triage costs ~$4,600/yr and compounded a 5–7× productivity edge.</p>
-          </div>
-          <div class="card-lift rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <p class="text-2sm font-semibold text-slate-900">⚡ Performance & backend systems</p>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600">99% latency reduction (40m → 3s) via Redis caching. TDD/BDD. Docker, K8s, CI/CD, full observability with ELK / Datadog. Multi-tenant SaaS, webhook hardening, OAuth2/JWT — built to survive production.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills & Tech Stack -->
-    <section id="skills" class="bg-slate-50">
-      <div class="mx-auto max-w-screen-2xl px-4 py-16 sm:px-6">
-        <h2 class="section-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Skills & Tech Stack</h2>
-        <p class="mt-2 max-w-3xl text-slate-600">Technical expertise across languages, frameworks, databases, and DevOps.</p>
-
-        <div class="reveal-group mt-8 grid gap-6 lg:grid-cols-2 xl:grid-cols-3">
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Languages</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Python (Expert)</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">TypeScript</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">JavaScript</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Node.js</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Golang</span>
-            </div>
-          </div>
-
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Backend Frameworks</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">FastAPI</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Flask</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Django</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Express</span>
-            </div>
-          </div>
-
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Frontend</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">React.js</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Next.js</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Tailwind CSS</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">HTML5</span>
-            </div>
-          </div>
-
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Async & Messaging</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">RabbitMQ</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Celery</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Kafka</span>
-            </div>
-          </div>
-
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Databases</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">PostgreSQL</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">MySQL</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">MongoDB</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Redis</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Oracle</span>
-            </div>
-          </div>
-        
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Quant & Data</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">nselib</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Pandas</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">NumPy</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">SciPy</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Scikit-learn</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Matplotlib</span>
-            </div>
-          </div>
-
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Market Feeds</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">ICICI Direct</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Interactive Brokers</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Zerodha</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Bloomberg</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Markit</span>
-            </div>
-          </div>
-
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Payments</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">NMI</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">FreedomPay Omnitokens</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Razorpay</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Worldpay</span>
-            </div>
-          </div>
-          
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Third Party Integrations</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Uber Eats</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Doordash</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Relay</span>              
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Onfleet</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">OneSignal</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">SparkPost</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Como</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Punchh</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Sparkfly</span>
-            </div>
-          </div>
-          
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Cloud & Infrastructure</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Docker</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Kubernetes</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Git</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Jenkins</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Autosys</span>
-            </div>
-          </div>
-          
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">AWS</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">EC2</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">S3</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">RDS (PostgreSQL)</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">VPC</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Subnet</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Route53</span>
-            </div>
-          </div>
-
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">Monitoring & Logging</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">ELK Stack</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Splunk</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">NewRelic</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Datadog</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Zabbix</span>
-            </div>
-          </div>
-
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2sm font-semibold text-slate-900">AI & LLM</h3>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Claude SDK</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">LangChain</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Ollama</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">RAG</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">MCP</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">AI Agents</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">Context-Engine Design</span>
-              <span class="rounded-full bg-slate-100 px-3 py-1 text-2sm text-slate-700">AI-Augmented SDLC</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- AI Tools & Workflow -->
-    <section id="ai-tools" class="bg-navy-900 relative overflow-hidden">
-      <div class="pointer-events-none absolute inset-0" style="background-image:radial-gradient(circle at 1px 1px, rgba(255,255,255,0.03) 1px, transparent 0);background-size:28px 28px;"></div>
-      <div class="pointer-events-none absolute top-0 right-0 h-64 w-64 rounded-full bg-accent/8 blur-3xl"></div>
-      <div class="relative mx-auto max-w-screen-2xl px-4 py-16 sm:px-6">
-        <div class="text-center mb-10">
-          <p class="text-xs font-semibold uppercase tracking-widest text-accent">How I build in 2026</p>
-          <h2 class="mt-2 text-2xl font-bold text-white sm:text-3xl">AI-Native Toolkit</h2>
-          <p class="mt-2 max-w-2xl mx-auto text-sm text-white/60">I don't just use AI tools — I build context engines around them. Here's the stack that gives me a 5–7× edge.</p>
-        </div>
-
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-
-          <div class="reveal group rounded-2xl border border-white/10 bg-white/5 p-6 transition hover:border-accent/40 hover:bg-white/8 hover:-translate-y-1 duration-200">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="grid h-10 w-10 place-items-center rounded-xl bg-accent/10 border border-accent/20">
-                <svg class="h-5 w-5 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09Z"/></svg>
-              </div>
-              <div>
-                <p class="text-sm font-bold text-white">Claude</p>
-                <p class="text-xs text-accent">Anthropic</p>
-              </div>
-            </div>
-            <p class="text-xs leading-relaxed text-white/60">My primary AI partner for architecture reviews, code generation, security audits, and documentation. Claude in Cowork + Claude Code for end-to-end agentic workflows.</p>
-          </div>
-
-          <div class="reveal group rounded-2xl border border-white/10 bg-white/5 p-6 transition hover:border-accent/40 hover:bg-white/8 hover:-translate-y-1 duration-200">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="grid h-10 w-10 place-items-center rounded-xl bg-accent/10 border border-accent/20">
-                <svg class="h-5 w-5 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14.25 9.75 16.5 12l-2.25 2.25m-4.5 0L7.5 12l2.25-2.25M6 20.25h12A2.25 2.25 0 0 0 20.25 18V6A2.25 2.25 0 0 0 18 3.75H6A2.25 2.25 0 0 0 3.75 6v12A2.25 2.25 0 0 0 6 20.25Z"/></svg>
-              </div>
-              <div>
-                <p class="text-sm font-bold text-white">Windsurf</p>
-                <p class="text-xs text-accent">Codeium</p>
-              </div>
-            </div>
-            <p class="text-xs leading-relaxed text-white/60">AI-first IDE for flow-state coding. Cascade agent handles multi-file refactors while I stay focused on architecture and business logic.</p>
-          </div>
-
-          <div class="reveal group rounded-2xl border border-white/10 bg-white/5 p-6 transition hover:border-accent/40 hover:bg-white/8 hover:-translate-y-1 duration-200">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="grid h-10 w-10 place-items-center rounded-xl bg-accent/10 border border-accent/20">
-                <svg class="h-5 w-5 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg>
-              </div>
-              <div>
-                <p class="text-sm font-bold text-white">Cursor</p>
-                <p class="text-xs text-accent">Anysphere</p>
-              </div>
-            </div>
-            <p class="text-xs leading-relaxed text-white/60">For deep codebase conversations — codebase-aware chat, symbol search, and inline edits. Great when I need to reason about a whole service at once.</p>
-          </div>
-
-          <div class="reveal group rounded-2xl border border-white/10 bg-white/5 p-6 transition hover:border-accent/40 hover:bg-white/8 hover:-translate-y-1 duration-200">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="grid h-10 w-10 place-items-center rounded-xl bg-accent/10 border border-accent/20">
-                <svg class="h-5 w-5 text-accent" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 0 0 1.5-.189m-1.5.189a6.01 6.01 0 0 1-1.5-.189m3.75 7.478a12.06 12.06 0 0 1-4.5 0m3.75 2.383a14.406 14.406 0 0 1-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 1 0-7.517 0c.85.493 1.509 1.333 1.509 2.316V18"/></svg>
-              </div>
-              <div>
-                <p class="text-sm font-bold text-white">Context Engine</p>
-                <p class="text-xs text-accent">My method</p>
-              </div>
-            </div>
-            <p class="text-xs leading-relaxed text-white/60">A structured, living knowledge base — architecture diagrams, API contracts, security runbooks, ADRs. Feeds every AI tool with precision context so outputs are production-grade, not generic.</p>
-          </div>
-
-        </div>
-
-        <p class="mt-8 text-center text-xs text-white/30 italic">"I don't just prompt — I engineer the context that makes AI output trustworthy."</p>
-      </div>
-    </section>
-
-    <!-- Experience / Career Contours -->
-    <section id="experience" class="bg-white">
-      <div class="mx-auto max-w-screen-2xl px-4 py-16 sm:px-6">
-        <h2 class="section-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Experience</h2>
-        <p class="mt-2 max-w-3xl text-slate-600">More than a decade of professional experience across backend systems, microservices, and DevOps.</p>
-
-        <div class="reveal-group mt-10 grid gap-6">
-          <!-- Role 1: Checkmate -->
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
-              <div>
-                <h3 class="text-2lg font-semibold text-slate-900">Senior Backend Engineer <span class="text-accent text-xs font-medium">(FDE · Embedded Technical Lead)</span></h3>
-                <p class="mt-1 text-2sm text-slate-600">Checkmate · Full-time · Remote</p>
-                <p class="mt-0.5 text-xs text-slate-400">All-in-one platform for restaurant brands — digital ordering, admin panel, loyalty, and delivery orchestration.</p>
-              </div>
-              <p class="text-2sm font-semibold text-accent">Jul 2023 — Present</p>
-            </div>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Embedded technical lead across <strong>35+ enterprise clients</strong> — scoped per-client requirements, coordinated 10+ engineers on features and integrations, and owned incident response end-to-end on a multi-tenant platform.</li>
-              <li>Established AI-native engineering standards adopted org-wide: built <em>do-ai-context</em> — a shared Claude Code context layer with domain files, PII/secrets safety hooks, and LLM-orchestrated release workflows — cutting triage costs ~$4,600/yr.</li>
-              <li>Built <em>PageIndex</em>, a codebase navigation index reducing AI triage steps by ~75%; automated release workflow cross-referencing Asana, GitHub, and cherry-pick history via LLM orchestration.</li>
-              <li>Built Slack-triggered AI debug agent (Claude SDK + Celery) with brand-scope isolation and PII guardrails.</li>
-              <li>Drove <strong>99% reduction in menu sync latency</strong> (40m → 3s) via distributed Redis caching across 35+ restaurant brands.</li>
-              <li>Led multi-provider delivery orchestration (DoorDash, Uber Eats, Relay) with unified abstraction layer for quoting, dispatching, and tracking; designed real-time failover mechanism reducing order cancellations.</li>
-              <li>Hardened inbound webhooks with HMAC signature verification, timestamp checks, replay protection; owned OAuth2/JWT auth for internal and external APIs.</li>
-              <li>Owned security hardening — reduced audit cycles from 30+ hrs to 6 hrs via AI-assisted tooling; shipped admin 2FA, per-brand password rotation, login audit trail, and breach incident response.</li>
-              <li>Led Flask 1.x → Flask 3 + Connexion 3 (ASGI/uvicorn) migration and shipped ML-powered recommendations v2.</li>
-            </ul>
-            <p class="mt-3 text-xs text-slate-400">Stack: Python Flask · Redis · React · Docker · JWT · Datadog · Claude SDK · NMI · FreedomPay · Celery</p>
-          </article>
-
-          <!-- Role 2: Bluetick Consultants -->
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
-              <div>
-                <h3 class="text-2lg font-semibold text-slate-900">Senior Software Engineer</h3>
-                <p class="mt-1 text-2sm text-slate-600">Bluetick Consultants Inc. · Full-time · Remote</p>
-              </div>
-              <p class="text-2sm font-semibold text-accent">Aug 2022 — Jun 2023</p>
-            </div>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Built a Python-based Aviation Resource Optimization System — leveraged heuristic algorithms to model complex operational and regulatory constraints, generating compliant, cost-efficient flight and crew plans.</li>
-              <li>Built data pipelines (Python, Pandas, Redis) to ingest schedule, crew, and resource data; optimized outputs reduced reliance on third-party vendors and lowered fuel and operational costs.</li>
-              <li>Built Golang/Fiber microservices to manage hierarchical data structures and CRUD workflows.</li>
-              <li>Worked API-first: kept OpenAPI/Swagger docs in sync and used Postman collections for contract-driven testing.</li>
-              <li>Containerized components with Docker and deployed on Linux-based environments; collaborated in a 4-member cross-functional team.</li>
-            </ul>
-          </article>
-
-          <!-- Role 3: Rackspace Technology -->
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
-              <div>
-                <h3 class="text-2lg font-semibold text-slate-900">Senior Software Developer III</h3>
-                <p class="mt-1 text-2sm text-slate-600">Rackspace Technology</p>
-              </div>
-              <p class="text-2sm font-semibold text-accent">Nov 2019 — Aug 2022</p>
-            </div>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Enhanced a Flask-based platform for enterprise storage hardware data collection and analysis across multiple vendors.</li>
-              <li>Reduced API latency by 60% via RabbitMQ and Celery automation.</li>
-              <li>Designed data models and access controls with clear tenant boundaries for customer-facing workflows across multiple accounts.</li>
-              <li>Migrated monolithic application to Kubernetes-based microservice architecture; refactored frontend to React SPA.</li>
-              <li>Developed internal CLI tooling to reduce support SLAs by streamlining common operational workflows.</li>
-            </ul>
-          </article>
-
-          <!-- Role 4: Gemini Solutions -->
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
-              <div>
-                <h3 class="text-2lg font-semibold text-slate-900">Senior Software Engineer (ETL)</h3>
-                <p class="mt-1 text-2sm text-slate-600">Gemini Solutions</p>
-              </div>
-              <p class="text-2sm font-semibold text-accent">Dec 2017 — Nov 2019</p>
-            </div>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Designed a customer support/ticketing history microservice using Node.js, Express, and Kafka (event-driven ingestion, auditability, and replay-safe processing).</li>
-              <li>Developed Django REST APIs for healthcare analytics (descriptive and predictive analysis of patient vitals).</li>
-              <li>Built internal CLI tools for FTP/SFTP access scheduled via Autosys.</li>
-              <li>Automated GoldenGate replication delay calculation and reporting from Sybase to Oracle.</li>
-            </ul>
-          </article>
-
-          <!-- Role 5: Global Analytics -->
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
-              <div>
-                <h3 class="text-2lg font-semibold text-slate-900">DevOps Engineer</h3>
-                <p class="mt-1 text-2sm text-slate-600">Global Analytics</p>
-              </div>
-              <p class="text-2sm font-semibold text-accent">Aug 2016 — Nov 2017</p>
-            </div>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Partnered with developers to implement a monitoring/observability tool API in Django for faster incident triage.</li>
-              <li>Integrated with Zabbix for automated alerts and issue tracking.</li>
-              <li>Reduced manpower required for issue identification and escalation by 80%.</li>
-            </ul>
-          </article>
-
-          <!-- Role 6: Infosys -->
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
-              <div>
-                <h3 class="text-2lg font-semibold text-slate-900">Senior System Engineer (Ops)</h3>
-                <p class="mt-1 text-2sm text-slate-600">Infosys</p>
-              </div>
-              <p class="text-2sm font-semibold text-accent">Feb 2014 — Jul 2016</p>
-            </div>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Developed Flask-RESTful backend APIs for an automated ticketing proof-of-concept serving a mobile frontend.</li>
-              <li>Provided L2 support for server applications using Splunk, ELK, and Oracle Siebel CRM.</li>
-              <li>Collaborated with cross-functional teams on automated ticketing system implementation.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education -->
-    <section id="education" class="bg-white">
-      <div class="mx-auto max-w-screen-2xl px-4 py-16 sm:px-6">
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Education</h2>        
-
-        <div class="mt-8 grid gap-6 md:grid-cols-3">
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2lg font-semibold text-slate-900">B.Tech in Electronics & Communication</h3>
-            <p class="mt-1 text-2sm text-slate-600">BPIT, Rohini (GGSIPU), Delhi</p>
-            <p class="mt-2 text-2sm font-semibold text-accent">2013 | 76%</p>
-          </article>
-
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2lg font-semibold text-slate-900">Senior Secondary (XII)</h3>
-            <p class="mt-1 text-2sm text-slate-600">Bal Bharti Public School, CBSE, Delhi</p>
-            <p class="mt-2 text-2sm font-semibold text-accent">2009 | 80%</p>
-          </article>
-
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-2lg font-semibold text-slate-900">Higher Secondary (X)</h3>
-            <p class="mt-1 text-2sm text-slate-600">J.M. Senior Secondary School, CBSE, Delhi</p>
-            <p class="mt-2 text-2sm font-semibold text-accent">2007 | 87%</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Certifications -->
-    <section id="certifications" class="bg-slate-50">
-      <div class="mx-auto max-w-screen-2xl px-4 py-16 sm:px-6">
-        <h2 class="section-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Certifications & Courses</h2>
-        <p class="mt-2 max-w-3xl text-slate-600">Professional certifications and continuous learning.</p>
-
-        <div class="reveal-group mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          <!-- AI & Generative AI -->
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-lg font-semibold text-slate-900">AI & Generative AI</h3>
-            <ul class="mt-4 space-y-3 text-2sm text-slate-600">
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <span>Claude Code in Action — Anthropic (Mar 2026)</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <span>Generative AI: Introduction and Applications — IBM (Feb 2026)</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Trading & Quant -->
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-lg font-semibold text-slate-900">Trading & Quant</h3>
-            <ul class="mt-4 space-y-3 text-2sm text-slate-600">
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <span>Coursera, Market Microstructure</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <span>Stock Trading Strategies, Technical Analysis (Dec 2022)</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-fac918c3-ebf1-4cc0-a309-dbf1046468a4.pdf" target="_blank" rel="noopener" class="underline hover:text-slate-900">Advanced Interactive Brokers API</a>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-6bd023a2-0d58-483f-a2dc-c54c3708494b.pdf" target="_blank" rel="noopener" class="underline hover:text-slate-900">Advanced Options Concepts - Probability, Greeks, Simulation</a>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-2a5ac93e-a899-4452-a16b-9d611d1fe750.pdf" target="_blank" rel="noopener" class="underline hover:text-slate-900">Stock Market Factor Investing Quantitative Trading</a>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Backend & APIs -->
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-lg font-semibold text-slate-900">Backend & APIs</h3>
-            <ul class="mt-4 space-y-3 text-2sm text-slate-600">
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <a href="https://www.udemy.com/certificate/UC-7422906a-4537-492e-a7e2-7a4e18630d92/" target="_blank" rel="noopener" class="underline hover:text-slate-900">The Complete FastAPI Course With OAuth & JWT Authentication</a>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <span>Python Certification, Infosys (Mar 2015)</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- DevOps & Cloud -->
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-lg font-semibold text-slate-900">DevOps & Cloud</h3>
-            <ul class="mt-4 space-y-3 text-2sm text-slate-600">
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <span>Introduction to Kubernetes, Linux Academy (Aug 2021)</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <a href="https://www.linkedin.com/learning/certificates/02c6a173aac4ca0e640bba548bbcba19a9fb94b8a1e820a5741f4fd4d025dd16?trk=backfilled_certificate" target="_blank" rel="noopener" class="underline hover:text-slate-900">Learning Docker (2018)</a>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-AQG9LI0F.pdf" target="_blank" rel="noopener" class="underline hover:text-slate-900">Git Version Control, Udemy (May 2018)</a>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Product & Business -->
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-lg font-semibold text-slate-900">Product & Business</h3>
-            <ul class="mt-4 space-y-3 text-2sm text-slate-600">
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <a href="https://www.udemy.com/share/101rJe3@aVpzU8MUKNm-7Myfoox_fAXjVIOO9Gx_lBcqptd2GrjirFxxirzu0puiee4F7AFl/" target="_blank" rel="noopener" class="underline hover:text-slate-900">Become a Product Manager</a>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Web3 & Blockchain -->
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-lg font-semibold text-slate-900">Web3 & Blockchain</h3>
-            <ul class="mt-4 space-y-3 text-2sm text-slate-600">
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <a href="https://www.coursera.org/account/accomplishments/verify/YQB6JX77XBDB" target="_blank" rel="noopener" class="underline hover:text-slate-900">Web3 and Blockchain Fundamentals</a>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Foundational -->
-          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 class="text-lg font-semibold text-slate-900">Foundational</h3>
-            <ul class="mt-4 space-y-3 text-2sm text-slate-600">
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <span>Open Sources & Systems Training, Infosys (May 2014)</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <span>Verilog Training, Electronics for You (Jun 2012)</span>
-              </li>
-              <li class="flex items-start gap-2">
-                <span class="mt-1 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent"></span>
-                <span>MATLAB Training, DRDO (Jun 2011)</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Major Projects -->
-    <section id="projects" class="bg-slate-50">
-      <div class="mx-auto max-w-screen-2xl px-4 py-16 sm:px-6">
-        <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-          <div>
-            <h2 class="section-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Major Projects</h2>
-            <p class="mt-2 max-w-3xl text-slate-600">Selected projects showcasing end-to-end ownership, AI-native engineering, and cross-domain system design.</p>
-          </div>
-          <a href="#contact" class="hidden sm:inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-4 py-2 text-2sm font-semibold text-slate-900 shadow-sm transition hover:bg-slate-50">Let’s collaborate</a>
-        </div>
-
-        <div class="reveal-group mt-10 grid gap-6 md:grid-cols-2">
-
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div class="flex items-center gap-3 mb-3">
-              <span class="rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-semibold text-accent">FoodTech · Multi-tenant SaaS</span>
-            </div>
-            <h3 class="text-2lg font-semibold text-slate-900">Direct Ordering Platform — Checkmate</h3>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600">Embedded technical lead across 35+ enterprise restaurant brands. Scoped per-client requirements, led 10+ engineers, and owned incident response end-to-end.</p>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Drove <strong>99% reduction in menu sync latency</strong> (40m → 3s) via distributed Redis caching.</li>
-              <li>Architected <em>do-ai-context</em> — org-wide AI context layer with PII hooks and LLM-orchestrated release workflows, saving ~$4,600/yr in triage costs.</li>
-              <li>Built <em>PageIndex</em> reducing AI triage steps by ~75%; automated releases cross-referencing Asana, GitHub, and cherry-pick history.</li>
-              <li>Built Slack-triggered AI debug agent (Claude SDK + Celery) with brand-scope isolation and PII guardrails.</li>
-              <li>Delivered integrations: Loyalty (Sparkfly, Punchh), Delivery (DoorDash, Uber Eats, Relay), Payments (NMI, FreedomPay Omnitokens).</li>
-            </ul>
-            <p class="mt-4 text-xs text-slate-400">Stack: Python Flask · Redis · React · Docker · JWT · Datadog · Claude SDK · Team: 10+</p>
-          </article>
-
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div class="flex items-center gap-3 mb-3">
-              <span class="rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-semibold text-accent">Fintech · Self-initiated</span>
-            </div>
-            <h3 class="text-2lg font-semibold text-slate-900">Real-Time Algorithmic Trading System</h3>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600">Full-stack ownership from architecture to execution — real-time quote processing, automated order execution, and an LLM reasoning layer for trade signals.</p>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Engineered real-time quote processing and automated order execution (Bracket, Trailing Stop-Loss, Target) via IBKR and ICICI Direct REST APIs.</li>
-              <li>Built LLM reasoning layer using LangChain + RAG (locally-hosted Ollama models) to contextualize trade signals against historical patterns and generate human-readable rationale before execution.</li>
-            </ul>
-            <p class="mt-4 text-xs text-slate-400">Stack: Python · Pandas · LangChain · Ollama · RAG · Docker · Socket Programming · ICICI · Team: 1</p>
-          </article>
-
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div class="flex items-center gap-3 mb-3">
-              <span class="rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-semibold text-accent">Fintech · ETL</span>
-            </div>
-            <h3 class="text-2lg font-semibold text-slate-900">Enterprise ETL Market Data Feed Handler</h3>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600">Production ETL aggregating Bloomberg and Markit API/FTP feeds into a unified schema for downstream trading and risk applications.</p>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Designed normalization layer handling disparate protocols, timestamp alignment, and corporate action adjustments.</li>
-              <li>Built with TDD from the ground up for production-grade reliability across financial data pipelines.</li>
-            </ul>
-            <p class="mt-4 text-xs text-slate-400">Stack: Python · TDD · Docker · Bloomberg · Markit · Team: 1</p>
-          </article>
-
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div class="flex items-center gap-3 mb-3">
-              <span class="rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-semibold text-accent">E-Commerce · MVP</span>
-            </div>
-            <h3 class="text-2lg font-semibold text-slate-900">JioMarket Seller Central — FMCG Portal</h3>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600">High-concurrency event-driven backend for Reliance’s FMCG merchant ecosystem. Cut time-to-market by 50% through clean API design and async-first architecture.</p>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Designed backend using Python (Sanic) and Kafka for real-time inventory updates and order processing across the merchant ecosystem.</li>
-              <li>50% reduction in time-to-market through clean API design and async-first architecture.</li>
-            </ul>
-            <p class="mt-4 text-xs text-slate-400">Stack: Python · Sanic · Redis · Flask · Kafka · Docker · JWT · Client: Reliance · Team: 4</p>
-          </article>
-
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:col-span-2">
-            <div class="flex items-center gap-3 mb-3">
-              <span class="rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-semibold text-accent">Cloud Infrastructure · Rackspace</span>
-            </div>
-            <h3 class="text-2lg font-semibold text-slate-900">StorageCenter & WidgetBoss — Rackspace</h3>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600">Modernized a legacy enterprise storage management monolith into Kubernetes microservices, and built CLI tooling that cut client-facing SLAs by 70%.</p>
-            <ul class="mt-4 list-disc space-y-2 pl-5 text-2sm leading-relaxed text-slate-600">
-              <li>Reduced API latency by 60% via asynchronous ETL (RabbitMQ + Celery) and migrated monolith to Kubernetes-based microservices.</li>
-              <li>Built CLI automation tool for storage backup management, cutting client-facing SLAs by 70%.</li>
-            </ul>
-            <p class="mt-4 text-xs text-slate-400">Stack: Python · React · Kubernetes · Docker · ELK · Splunk · RabbitMQ · Team: 6</p>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Open Source -->
-    <section id="open-source" class="bg-white">
-      <div class="mx-auto max-w-screen-2xl px-4 py-16 sm:px-6">
-        <h2 class="section-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Open Source</h2>
-        <p class="mt-2 max-w-3xl text-slate-600">Public work — libraries, tooling, and educational resources freely available on GitHub.</p>
-
-        <div class="reveal-group mt-8 grid gap-6 md:grid-cols-3">
-
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm flex flex-col">
-            <div class="flex items-center justify-between mb-3">
-              <span class="rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-semibold text-accent">Library · Maintainer</span>
-              <div class="flex items-center gap-1 text-xs text-slate-400">
-                <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                1
-              </div>
-            </div>
-            <h3 class="text-2lg font-semibold text-slate-900">nselib</h3>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600 flex-1">Python library for comprehensive access to NSE market data — real-time and historical equities, derivatives, India VIX, indices, and corporate filings. Built for quant traders and data engineers working with Indian markets.</p>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">Python</span>
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">NSE</span>
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">Market Data</span>
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">Apache 2.0</span>
-            </div>
-            <a href="https://github.com/abhishakegupta91/nselib" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-2sm font-semibold text-accent hover:brightness-125 transition">View on GitHub <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm flex flex-col">
-            <div class="flex items-center justify-between mb-3">
-              <span class="rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-semibold text-accent">DevOps · Tooling</span>
-            </div>
-            <h3 class="text-2lg font-semibold text-slate-900">my-workstation-setup</h3>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600 flex-1">Ansible playbooks that auto-provision full dev environments on Ubuntu, Debian, and EC2 in one command — Zsh, Docker, Nginx, Portainer, Uptime Kuma, Tailscale/WireGuard, UFW, and GitHub Actions CI/CD.</p>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">Ansible</span>
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">Docker</span>
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">Ubuntu / EC2</span>
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">GPL-3.0</span>
-            </div>
-            <a href="https://github.com/abhishakegupta91/my-workstation-setup" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-2sm font-semibold text-accent hover:brightness-125 transition">View on GitHub <span aria-hidden="true">→</span></a>
-          </article>
-
-          <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm flex flex-col">
-            <div class="flex items-center justify-between mb-3">
-              <span class="rounded-full bg-accent/10 px-2.5 py-0.5 text-xs font-semibold text-accent">Education · Curriculum</span>
-            </div>
-            <h3 class="text-2lg font-semibold text-slate-900">quant-systems-roadmap</h3>
-            <p class="mt-2 text-2sm leading-relaxed text-slate-600 flex-1">16-week curriculum for Staff-level expertise in trading systems and fintech architecture — exchange mechanics, low-latency system design, SEBI compliance, and risk management engines focused on NSE/BSE.</p>
-            <div class="mt-4 flex flex-wrap gap-2">
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">Quant Finance</span>
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">System Design</span>
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">NSE / BSE</span>
-              <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs text-slate-600">CC BY 4.0</span>
-            </div>
-            <a href="https://github.com/abhishakegupta91/quant-systems-roadmap" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 text-2sm font-semibold text-accent hover:brightness-125 transition">View on GitHub <span aria-hidden="true">→</span></a>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Posts & Publications -->
-    <section id="posts" class="bg-white">
-      <div class="mx-auto max-w-screen-2xl px-4 py-16 sm:px-6">
-        <h2 class="section-heading text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Posts & Publications</h2>
-
-        <div class="mt-8">
-          <h3 class="text-lg font-semibold text-slate-900">LinkedIn</h3>
-          <p class="mt-1 max-w-3xl text-2sm text-slate-600">Featured articles on LinkedIn.</p>
-
-          <div class="mt-6 grid gap-6 md:grid-cols-3">
-            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <span class="inline-block rounded-full bg-accent/10 px-2 py-0.5 text-xs font-semibold text-accent mb-3">New</span>
-              <h3 class="text-2lg font-semibold text-slate-900">How I Built an AI Code Reviewer That Never Gets Tired (And Caught 5 Real Bugs)</h3>
-              <p class="mt-2 text-2sm leading-relaxed text-slate-600">How I stopped reviewing code manually and built an AI-powered reviewer that caught a production bug on the first try.</p>
-              <a href="https://www.linkedin.com/pulse/how-i-built-ai-code-reviewer-never-gets-tired-caught-5-gupta-c0i5c" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Read post <span aria-hidden="true">→</span></a>
-            </article>
-
-            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <span class="inline-block rounded-full bg-accent/10 px-2 py-0.5 text-xs font-semibold text-accent mb-3">New</span>
-              <h3 class="text-2lg font-semibold text-slate-900">Why I Stopped Looking at Price and Started Looking at Volatility</h3>
-              <p class="mt-2 text-2sm leading-relaxed text-slate-600">Whether debugging a distributed system or trading a 15-minute chart — noise is your biggest enemy. How volatility changes the game.</p>
-              <a href="https://www.linkedin.com/pulse/why-i-stopped-looking-price-started-volatility-abhishake-gupta-ghfrc" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Read post <span aria-hidden="true">→</span></a>
-            </article>
-
-            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <span class="inline-block rounded-full bg-accent/10 px-2 py-0.5 text-xs font-semibold text-accent mb-3">New</span>
-              <h3 class="text-2lg font-semibold text-slate-900">I Got Tired of Setting Up Servers Manually — So I Automated Everything with Ansible</h3>
-              <p class="mt-2 text-2sm leading-relaxed text-slate-600">Every fresh Ubuntu setup meant hours of the same steps. Here's how I automated Zsh, tmux, Docker and more with Ansible.</p>
-              <a href="https://www.linkedin.com/pulse/i-got-tired-setting-up-servers-manually-so-automated-everything-2zxxc" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Read post <span aria-hidden="true">→</span></a>
-            </article>
-
-            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <h3 class="text-2lg font-semibold text-slate-900">Comfort Zone: Where Your Dreams Go to Die Quietly</h3>
-              <p class="mt-2 text-2sm leading-relaxed text-slate-600">Reflections on breaking out of comfort zones to pursue meaningful growth.</p>
-              <a href="https://www.linkedin.com/pulse/comfort-zone-where-your-dreams-go-die-quietly-abhishake-gupta-my9uc" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Read post <span aria-hidden="true">→</span></a>
-            </article>
-
-            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <h3 class="text-2lg font-semibold text-slate-900">Unlocking Alpha: Your Guide to Feature Engineering for Trading</h3>
-              <p class="mt-2 text-2sm leading-relaxed text-slate-600">A deep dive into feature engineering techniques for quantitative trading strategies.</p>
-              <a href="https://www.linkedin.com/pulse/unlocking-alpha-your-guide-feature-engineering-trading-gupta-9rlbc" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Read post <span aria-hidden="true">→</span></a>
-            </article>
-
-            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <h3 class="text-2lg font-semibold text-slate-900">Quants Workflow</h3>
-              <p class="mt-2 text-2sm leading-relaxed text-slate-600">An overview of the quantitative analyst workflow from data to deployment.</p>
-              <a href="https://www.linkedin.com/pulse/quants-workflow-abhishake-gupta-8eftc" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Read post <span aria-hidden="true">→</span></a>
-            </article>
-          </div>
-        </div>
-
-        <div class="mt-12">
-          <h3 class="text-lg font-semibold text-slate-900">Medium</h3>
-          <p class="mt-1 max-w-3xl text-2sm text-slate-600">Featured articles on Medium.</p>
-
-          <div class="mt-6 grid gap-6 md:grid-cols-3">
-            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <h3 class="text-2lg font-semibold text-slate-900">What if I had bought NIFTY50 every day since 2000?</h3>
-              <p class="mt-2 text-2sm leading-relaxed text-slate-600">A practical exploration of long-term investing behavior using NIFTY50 as a baseline.</p>
-              <a href="https://medium.com/@letspython3.x/what-if-i-had-bought-nifty50-every-day-since-year-2000-60b20cb78545" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Read post <span aria-hidden="true">→</span></a>
-            </article>
-
-            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <h3 class="text-2lg font-semibold text-slate-900">MacOS Setup: Homebrew, iTerm2, Zsh, Oh My Zsh</h3>
-              <p class="mt-2 text-2sm leading-relaxed text-slate-600">A clean developer setup guide for macOS tooling and terminal productivity.</p>
-              <a href="https://medium.com/@letspython3.x/gotta-macos-install-homebrew-iterm2-zsh-ohmyzsh-4b620e7ac0d" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Read post <span aria-hidden="true">→</span></a>
-            </article>
-
-            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <h3 class="text-2lg font-semibold text-slate-900">Learn and Implement Candlestick Patterns (Python)</h3>
-              <p class="mt-2 text-2sm leading-relaxed text-slate-600">A hands-on guide to identifying and coding candlestick patterns for trading analysis.</p>
-              <a href="https://medium.com/@letspython3.x/learn-and-implement-candlestick-patterns-python-6de09854fa3e" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Read post <span aria-hidden="true">→</span></a>
-            </article>
-
-            <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
-              <h3 class="text-2lg font-semibold text-slate-900">Python File Format Conversion: RPT to CSV</h3>
-              <p class="mt-2 text-2sm leading-relaxed text-slate-600">Automating reporting workflows by converting legacy RPT data into CSV files using Python.</p>
-              <a href="https://medium.com/@letspython3.x/python-file-format-conversion-rpt-to-csv-files-e0ca7d1cd7b2" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Read post <span aria-hidden="true">→</span></a>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact (anchor for CTA) -->
-    <section id="contact" class="bg-slate-50">
-      <div class="mx-auto max-w-screen-2xl px-4 py-16 sm:px-6 text-center">
-        <h2 class="section-heading inline-block text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">Let's Build Something</h2>
-        <p class="mt-3 text-slate-600">Open to new roles, freelance projects, or just a good engineering conversation. Drop me a line.</p>
-        <button id="emailBtn" type="button" class="mt-6 inline-flex items-center justify-center rounded-2xl bg-accent px-6 py-3 text-2sm font-semibold text-slate-900 shadow transition hover:brightness-95">Reveal Email</button>
-        <p id="emailReveal" class="mt-4 hidden text-2sm text-slate-700">
-          <span class="font-semibold">Email:</span>
-          <a href="mailto:abhishakegupta91@gmail.com" class="underline hover:text-slate-900">abhishakegupta91@gmail.com</a>
-        </p>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="bg-navy-900 text-white/80">
-    <div class="mx-auto max-w-screen-2xl px-4 py-10 sm:px-6">
-      <div class="flex flex-col items-center gap-6 sm:flex-row sm:justify-between">
-        <p class="text-2sm">&copy; <span id="current-year"></span> Abhishake Gupta. All rights reserved.</p>
-
-        <ul class="flex items-center gap-4">
-          <li>
-            <a href="https://stackoverflow.com/users/3940406/abhishake-gupta" target="_blank" rel="noopener" aria-label="Stack Overflow · 3,090 rep" title="Stack Overflow · 3,090 rep" class="hover:text-white transition">
-              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M15 21h-10v-2h10v2zm6-11.665l-1.571-9.335-1.97.33 1.572 9.335 1.969-.33zm-2.456 6.235l-2.866-7.21-1.849.736 2.866 7.21 1.849-.736zm-3.678 2.535l-4.707-5.723-1.511 1.244 4.707 5.723 1.511-1.244zm-4.989 1.93l-5.921-3.597-1.029 1.695 5.922 3.597 1.028-1.695zm-1.877-8.035l-6.927-.001v2h6.927v-2z"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://twitter.com/letspython3x" target="_blank" rel="noopener" aria-label="Twitter" class="hover:text-white transition">
-              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.155 11.675-11.495 0-.175 0-.349-.012-.522A8.18 8.18 0 0 0 22 5.92a8.19 8.19 0 0 1-2.357.636 4.077 4.077 0 0 0 1.804-2.235 8.29 8.29 0 0 1-2.606.98 4.13 4.13 0 0 0-7.034 3.743A11.71 11.71 0 0 1 3.39 4.62a4.012 4.012 0 0 0 1.277 5.5 4.1 4.1 0 0 1-1.87-.508v.051a4.122 4.122 0 0 0 3.31 4.036 4.1 4.1 0 0 1-1.862.07 4.13 4.13 0 0 0 3.852 2.83A8.28 8.28 0 0 1 2 18.407a11.68 11.68 0 0 0 6.29 1.84"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/abhishakegupta91/" target="_blank" rel="noopener" aria-label="GitHub" class="hover:text-white transition">
-              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.185 6.839 9.51.5.092.682-.217.682-.483 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.157-1.11-1.465-1.11-1.465-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.338c1.909-1.296 2.747-1.026 2.747-1.026.546 1.378.202 2.397.1 2.65.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.31.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.021C22 6.484 17.522 2 12 2Z" clip-rule="evenodd"/></svg>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/abhishake-gupta/" target="_blank" rel="noopener" aria-label="LinkedIn" class="hover:text-white transition">
-              <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.268c-.966 0-1.75-.784-1.75-1.75s.784-1.75 1.75-1.75 1.75.784 1.75 1.75-.784 1.75-1.75 1.75zm13.5 11.268h-3v-5.604c0-1.337-.027-3.063-1.867-3.063-1.868 0-2.154 1.459-2.154 2.967v5.7h-3v-10h2.881v1.367h.041c.401-.761 1.381-1.563 2.841-1.563 3.039 0 3.6 2.001 3.6 4.604v5.592z"/></svg>
-            </a>
-          </li>
-        </ul>
-      </div>
-
-      <p class="mt-6 text-center text-xs text-white/50">Built with Claude · Windsurf · GitHub Pages · Tailwind CSS &nbsp;·&nbsp; <a href="#contact" class="underline hover:text-white">Open to work — let's talk</a>.</p>
+    
+</div></div>
+<section id="systems" class="light" aria-labelledby="sys-h"><div class="wrap">
+  <h2 id="sys-h">Systems I've designed and built</h2>
+  <p class="sub">Open any card for the architecture, the problem and the result.</p>
+  <ul class="cards">
+      <li><button class="card" type="button" data-open="d-agent">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="20" width="130" height="56" rx="3" class="b "/><text x="75.0" y="54.0" class="t ">Tagged ticket</text><rect x="180" y="20" width="130" height="56" rx="3" class="b "/><text x="245.0" y="54.0" class="t ">AWS Lambda</text><rect x="350" y="20" width="130" height="56" rx="3" class="b "/><text x="415.0" y="44.0" class="t ">GitHub</text><text x="415.0" y="64.0" class="t ">Actions</text><rect x="180" y="122" width="300" height="62" rx="3" class="b hot"/><text x="330.0" y="149.0" class="t hot">Claude agent</text><text x="330.0" y="169.0" class="t hot">writes the fix, runs the tests</text><rect x="10" y="125" width="130" height="56" rx="3" class="b "/><text x="75.0" y="159.0" class="t ">Datadog logs</text><rect x="10" y="222" width="130" height="56" rx="3" class="b "/><text x="75.0" y="256.0" class="t ">do-ai-context</text><rect x="180" y="222" width="130" height="56" rx="3" class="b "/><text x="245.0" y="246.0" class="t ">Draft pull</text><text x="245.0" y="266.0" class="t ">request</text><rect x="350" y="222" width="130" height="56" rx="3" class="b "/><text x="415.0" y="246.0" class="t ">Engineer</text><text x="415.0" y="266.0" class="t ">approves</text><rect x="520" y="222" width="110" height="56" rx="3" class="b "/><text x="575.0" y="256.0" class="t ">Live</text><path d="M140 48L176 48" class="l " marker-end="url(#a)"/><path d="M310 48L346 48" class="l " marker-end="url(#a)"/><path d="M415 76L415 118" class="l " marker-end="url(#a)"/><path d="M140 153L176 153" class="l " marker-end="url(#a)"/><path d="M140 250L160 250L160 170L176 170" class="l " marker-end="url(#a)"/><path d="M245 184L245 218" class="l " marker-end="url(#a)"/><path d="M310 250L346 250" class="l " marker-end="url(#a)"/><path d="M480 250L516 250" class="l " marker-end="url(#a)"/></svg></span>
+        <span class="who">Checkmate</span>
+        <span class="ttl">An agent that turns a tagged ticket into a tested fix</span>
+        <span class="res">48 of 48 pull requests deployed</span>
+        <span class="go">See how it works</span>
+      </button></li>
+      <li><button class="card" type="button" data-open="d-context">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="20" width="180" height="56" rx="3" class="b "/><text x="100.0" y="54.0" class="t ">Which repo holds what</text><rect x="10" y="122" width="180" height="56" rx="3" class="b "/><text x="100.0" y="156.0" class="t ">Coding standards</text><rect x="10" y="224" width="180" height="56" rx="3" class="b "/><text x="100.0" y="248.0" class="t ">Safety hooks for</text><text x="100.0" y="268.0" class="t ">private data</text><rect x="250" y="104" width="150" height="92" rx="3" class="b hot"/><text x="325.0" y="146.0" class="t hot">do-ai-context</text><text x="325.0" y="166.0" class="t hot">one shared source</text><rect x="460" y="50" width="170" height="70" rx="3" class="b "/><text x="545.0" y="81.0" class="t ">Every engineer&#x27;s</text><text x="545.0" y="101.0" class="t ">Claude Code</text><rect x="460" y="180" width="170" height="70" rx="3" class="b "/><text x="545.0" y="221.0" class="t ">The bug-fix agent</text><path d="M190 48L220 48L220 130L246 130" class="l " marker-end="url(#a)"/><path d="M190 150L246 150" class="l " marker-end="url(#a)"/><path d="M190 252L220 252L220 170L246 170" class="l " marker-end="url(#a)"/><path d="M400 130L430 130L430 85L456 85" class="l " marker-end="url(#a)"/><path d="M400 170L430 170L430 215L456 215" class="l " marker-end="url(#a)"/></svg></span>
+        <span class="who">Checkmate</span>
+        <span class="ttl">do-ai-context, the shared brain behind our AI agents</span>
+        <span class="res">About 75% fewer triage steps</span>
+        <span class="go">See how it works</span>
+      </button></li>
+      <li><button class="card" type="button" data-open="d-security">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="20" width="150" height="56" rx="3" class="b "/><text x="85.0" y="54.0" class="t ">Admin users</text><rect x="10" y="122" width="150" height="56" rx="3" class="b "/><text x="85.0" y="156.0" class="t ">Customers</text><rect x="10" y="224" width="150" height="56" rx="3" class="b "/><text x="85.0" y="258.0" class="t ">Partner webhooks</text><rect x="230" y="64" width="200" height="172" rx="3" class="b hot"/><text x="330.0" y="126.0" class="t hot">Every request checked</text><text x="330.0" y="146.0" class="t hot">Who is asking?</text><text x="330.0" y="166.0" class="t hot">Which brand is it for?</text><text x="330.0" y="186.0" class="t hot">Is it signed?</text><rect x="500" y="114" width="130" height="72" rx="3" class="b "/><text x="565.0" y="146.0" class="t ">Each brand&#x27;s</text><text x="565.0" y="166.0" class="t ">own data</text><path d="M160 48L195 48L195 110L226 110" class="l " marker-end="url(#a)"/><path d="M160 150L226 150" class="l " marker-end="url(#a)"/><path d="M160 252L195 252L195 190L226 190" class="l " marker-end="url(#a)"/><path d="M430 150L496 150" class="l " marker-end="url(#a)"/></svg></span>
+        <span class="who">Checkmate</span>
+        <span class="ttl">Security that no new feature can skip by mistake</span>
+        <span class="res">30+ fixes in about 8 weeks</span>
+        <span class="go">See how it works</span>
+      </button></li>
+      <li><button class="card" type="button" data-open="d-delivery">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="28" width="150" height="72" rx="3" class="b "/><text x="85.0" y="60.0" class="t ">Brand or franchise</text><text x="85.0" y="80.0" class="t ">sets distance fees</text><rect x="10" y="190" width="150" height="72" rx="3" class="b "/><text x="85.0" y="232.0" class="t ">Customer order</text><rect x="210" y="74" width="190" height="152" rx="3" class="b hot"/><text x="305.0" y="126.0" class="t hot">Advanced delivery</text><text x="305.0" y="146.0" class="t hot">prices by distance</text><text x="305.0" y="166.0" class="t hot">asks partners in</text><text x="305.0" y="186.0" class="t hot">priority order</text><g class="prov" data-p="DoorDash"><rect x="480" y="20" width="150" height="56" rx="3" class="b "/><text x="555.0" y="54.0" class="t ">1. DoorDash</text><path d="M400 120L440 120L440 48L476 48" class="l " marker-end="url(#a)"/></g><g class="prov" data-p="Uber Eats"><rect x="480" y="122" width="150" height="56" rx="3" class="b "/><text x="555.0" y="156.0" class="t ">2. Uber Eats</text><path d="M400 150L476 150" class="l " marker-end="url(#a)"/></g><g class="prov" data-p="Relay"><rect x="480" y="224" width="150" height="56" rx="3" class="b "/><text x="555.0" y="258.0" class="t ">3. Relay</text><path d="M400 180L440 180L440 252L476 252" class="l " marker-end="url(#a)"/></g><path d="M160 64L185 64L185 120L206 120" class="l " marker-end="url(#a)"/><path d="M160 226L185 226L185 180L206 180" class="l " marker-end="url(#a)"/><text x="305" y="262" class="s">One can&#x27;t deliver?</text><text x="305" y="282" class="s">The next is asked.</text></svg></span>
+        <span class="who">Checkmate</span>
+        <span class="ttl">Advanced delivery with safe failover, so a dropped order isn&#x27;t a lost sale</span>
+        <span class="res">Cancellations down to 0.43%</span>
+        <span class="go">See how it works</span>
+      </button></li>
+      <li><button class="card" type="button" data-open="d-menu">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="114" width="140" height="72" rx="3" class="b "/><text x="80.0" y="156.0" class="t ">Menu change</text><rect x="220" y="94" width="190" height="112" rx="3" class="b hot"/><text x="315.0" y="146.0" class="t hot">Distributed</text><text x="315.0" y="166.0" class="t hot">Redis cache</text><rect x="480" y="20" width="150" height="50" rx="3" class="b "/><text x="555.0" y="51.0" class="t ">Brand</text><rect x="480" y="90" width="150" height="50" rx="3" class="b "/><text x="555.0" y="121.0" class="t ">Brand</text><rect x="480" y="160" width="150" height="50" rx="3" class="b "/><text x="555.0" y="191.0" class="t ">Brand</text><rect x="480" y="230" width="150" height="50" rx="3" class="b "/><text x="555.0" y="261.0" class="t ">35+ in total</text><path d="M150 150L216 150" class="l " marker-end="url(#a)"/><path d="M410 150L445 150L445 45L476 45" class="l " marker-end="url(#a)"/><path d="M410 150L445 150L445 115L476 115" class="l " marker-end="url(#a)"/><path d="M410 150L445 150L445 185L476 185" class="l " marker-end="url(#a)"/><path d="M410 150L445 150L445 255L476 255" class="l " marker-end="url(#a)"/><text x="315" y="240" class="s">40 min to 3 s</text></svg></span>
+        <span class="who">Checkmate</span>
+        <span class="ttl">Menu sync, cut from 40 minutes to 3 seconds</span>
+        <span class="res">99% faster</span>
+        <span class="go">See how it works</span>
+      </button></li>
+      <li><button class="card" type="button" data-open="d-nx">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="30" width="140" height="56" rx="3" class="b "/><text x="80.0" y="64.0" class="t ">Market data</text><rect x="10" y="122" width="140" height="56" rx="3" class="b "/><text x="80.0" y="156.0" class="t ">NSE filings</text><rect x="190" y="122" width="130" height="56" rx="3" class="b "/><text x="255.0" y="146.0" class="t ">Gemini reads</text><text x="255.0" y="166.0" class="t ">the facts</text><rect x="190" y="30" width="130" height="56" rx="3" class="b "/><text x="255.0" y="64.0" class="t ">Signals</text><rect x="360" y="76" width="130" height="56" rx="3" class="b hot"/><text x="425.0" y="110.0" class="t hot">Risk checks</text><rect x="530" y="76" width="100" height="56" rx="3" class="b "/><text x="580.0" y="110.0" class="t ">Orders</text><rect x="190" y="222" width="300" height="56" rx="3" class="b "/><text x="340.0" y="256.0" class="t ">Backtests retire weak strategies</text><path d="M150 58L186 58" class="l " marker-end="url(#a)"/><path d="M150 150L186 150" class="l " marker-end="url(#a)"/><path d="M255 122L255 90" class="l " marker-end="url(#a)"/><path d="M320 58L340 58L340 104L356 104" class="l " marker-end="url(#a)"/><path d="M490 104L526 104" class="l " marker-end="url(#a)"/><path d="M340 222L340 200L170 200L170 72L186 72" class="l d" marker-end="url(#a)"/></svg></span>
+        <span class="who">Personal project</span>
+        <span class="ttl">NX-Trade, my own algo trading platform for Indian markets</span>
+        <span class="res">4,000+ automated tests</span>
+        <span class="go">See how it works</span>
+      </button></li>
+      <li><button class="card" type="button" data-open="d-tax">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="54" width="130" height="56" rx="3" class="b "/><text x="75.0" y="88.0" class="t ">Individuals</text><rect x="10" y="190" width="130" height="56" rx="3" class="b "/><text x="75.0" y="224.0" class="t ">Businesses</text><rect x="210" y="94" width="180" height="112" rx="3" class="b hot"/><text x="300.0" y="146.0" class="t hot">taxastro.in</text><text x="300.0" y="166.0" class="t hot">running on AWS</text><rect x="460" y="14" width="170" height="54" rx="3" class="b "/><text x="545.0" y="47.0" class="t ">Tax calculators</text><rect x="460" y="86" width="170" height="54" rx="3" class="b "/><text x="545.0" y="119.0" class="t ">Client sign-in</text><rect x="460" y="158" width="170" height="54" rx="3" class="b "/><text x="545.0" y="191.0" class="t ">Chat assistant</text><rect x="460" y="230" width="170" height="54" rx="3" class="b "/><text x="545.0" y="263.0" class="t ">Book an advisor</text><path d="M140 82L175 82L175 130L206 130" class="l " marker-end="url(#a)"/><path d="M140 218L175 218L175 170L206 170" class="l " marker-end="url(#a)"/><path d="M390 150L425 150L425 41L456 41" class="l " marker-end="url(#a)"/><path d="M390 150L425 150L425 113L456 113" class="l " marker-end="url(#a)"/><path d="M390 150L425 150L425 185L456 185" class="l " marker-end="url(#a)"/><path d="M390 150L425 150L425 257L456 257" class="l " marker-end="url(#a)"/></svg></span>
+        <span class="who">Freelance project</span>
+        <span class="ttl">TaxAstro, a tax firm&#x27;s website and client tools</span>
+        <span class="res">Live on AWS</span>
+        <span class="go">See how it works</span>
+      </button></li>
+      <li><button class="card" type="button" data-open="d-flight">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="20" width="160" height="56" rx="3" class="b "/><text x="90.0" y="54.0" class="t ">Flight schedule</text><rect x="10" y="122" width="160" height="56" rx="3" class="b "/><text x="90.0" y="156.0" class="t ">Crew</text><rect x="10" y="224" width="160" height="56" rx="3" class="b "/><text x="90.0" y="258.0" class="t ">Aircraft</text><rect x="230" y="84" width="190" height="132" rx="3" class="b hot"/><text x="325.0" y="126.0" class="t hot">Optimization</text><text x="325.0" y="146.0" class="t hot">applies operating</text><text x="325.0" y="166.0" class="t hot">rules, finds a</text><text x="325.0" y="186.0" class="t hot">workable plan</text><rect x="480" y="60" width="150" height="60" rx="3" class="b "/><text x="555.0" y="96.0" class="t ">Flight plan</text><rect x="480" y="180" width="150" height="60" rx="3" class="b "/><text x="555.0" y="216.0" class="t ">Crew plan</text><path d="M170 48L200 48L200 120L226 120" class="l " marker-end="url(#a)"/><path d="M170 150L226 150" class="l " marker-end="url(#a)"/><path d="M170 252L200 252L200 180L226 180" class="l " marker-end="url(#a)"/><path d="M420 130L450 130L450 90L476 90" class="l " marker-end="url(#a)"/><path d="M420 170L450 170L450 210L476 210" class="l " marker-end="url(#a)"/></svg></span>
+        <span class="who">Private aviation client</span>
+        <span class="ttl">Flight and crew plans that follow the rules</span>
+        <span class="res">Lower fuel and operating costs</span>
+        <span class="go">See how it works</span>
+      </button></li>
+      <li><button class="card" type="button" data-open="d-jio">
+        <span class="pic" aria-hidden="true"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="54" width="130" height="56" rx="3" class="b "/><text x="75.0" y="88.0" class="t ">Sellers</text><rect x="10" y="190" width="130" height="56" rx="3" class="b "/><text x="75.0" y="224.0" class="t ">Orders</text><rect x="210" y="114" width="130" height="72" rx="3" class="b hot"/><text x="275.0" y="146.0" class="t hot">Kafka</text><text x="275.0" y="166.0" class="t hot">events</text><rect x="400" y="114" width="110" height="72" rx="3" class="b "/><text x="455.0" y="146.0" class="t ">Python</text><text x="455.0" y="166.0" class="t ">services</text><rect x="540" y="54" width="90" height="56" rx="3" class="b "/><text x="585.0" y="88.0" class="t ">Stock</text><rect x="540" y="190" width="90" height="56" rx="3" class="b "/><text x="585.0" y="214.0" class="t ">Order</text><text x="585.0" y="234.0" class="t ">status</text><path d="M140 82L175 82L175 140L206 140" class="l " marker-end="url(#a)"/><path d="M140 218L175 218L175 162L206 162" class="l " marker-end="url(#a)"/><path d="M340 150L396 150" class="l " marker-end="url(#a)"/><path d="M510 140L525 140L525 82L536 82" class="l " marker-end="url(#a)"/><path d="M510 162L525 162L525 218L536 218" class="l " marker-end="url(#a)"/></svg></span>
+        <span class="who">Client project</span>
+        <span class="ttl">The first version of the JioMarket seller portal</span>
+        <span class="res">50% less time to market</span>
+        <span class="go">See how it works</span>
+      </button></li>
+  </ul>
+</div></section>
+<section class="nums" aria-label="Work in numbers"><div class="wrap"><dl>
+  <div><dt>orders a day on the platform I lead</dt><dd>70,000+</dd></div>
+  <div><dt>restaurant brands on that platform</dt><dd>35+</dd></div>
+  <div><dt>engineers I lead on delivery</dt><dd>10+</dd></div>
+  <div><dt>test coverage, with 2-minute deploys</dt><dd>80%+</dd></div>
+</dl></div></section>
+<section id="experience" class="dark" aria-labelledby="exp-h"><div class="wrap">
+  <h2 id="exp-h">Experience</h2>
+  <div class="jobs">
+      <article class="job"><p class="when">2023 to now</p><div><h3>Checkmate</h3><p class="role">Senior Backend Engineer, embedded technical lead</p><ul>
+        <li><strong>AI agents.</strong> Built the agent that turns tagged tickets into tested fixes, with 48 of 48 deployed, and the shared context it works from. Added a Slack-triggered debugging agent, and scripts that made release prep 5 to 7 times faster.</li>
+        <li><strong>Security.</strong> Led 30+ fixes and 400+ automated tests in about 8 weeks: brand-level access checks, token revocation, two-factor sign-in for admins and signed webhooks. Audit cycles went from 30+ hours to 6.</li>
+        <li><strong>Platform.</strong> Led the move from Flask 1.x to Flask 3, cut deploys to 2 minutes, brought test coverage above 80% and took menu sync from 40 minutes to 3 seconds.</li>
+        <li><strong>Delivery and payments.</strong> Designed advanced delivery: brands set fees by distance, and safe failover asks the next partner when one can't deliver, so the sale isn't lost. Cancellations are down to 0.43%. Added Punchh, Sparkfly, NMI and FreedomPay.</li></ul></div></article>
+      <article class="job"><p class="when">2022 to 2023</p><div><h3>Bluetick Consultants</h3><p class="role">Senior Software Engineer, embedded in client teams</p><ul>
+        <li>For a US private aviation operator, built a Python system that turns operating rules into workable flight and crew plans, lowering fuel and operating costs.</li>
+        <li>For Reliance's JioMarket seller portal, designed the event-driven backend of the first version and cut time to market by 50%.</li></ul></div></article>
+      <article class="job"><p class="when">2019 to 2022</p><div><h3>Rackspace Technology</h3><p class="role">Senior Software Developer III</p><ul>
+        <li>Moved an enterprise storage platform from a monolith to Kubernetes microservices and cut API latency by 60%.</li>
+        <li>Designed data models and access rules that keep each customer's data separate.</li>
+        <li>Built command-line tools for storage backups that cut client turnaround time by 70%.</li></ul></div></article>
+      <article class="job"><p class="when">2017 to 2019</p><div><h3>Gemini Solutions</h3><p class="role">Senior Software Engineer</p><ul>
+        <li>For a global asset manager, built the production pipelines that bring Bloomberg and Markit data into one format for trading and risk.</li>
+        <li>Designed an event-driven ticket history service in Node.js and Kafka, and analytics APIs for patient vitals.</li></ul></div></article>
+      <article class="job"><p class="when">2016 to 2017</p><div><h3>Global Analytics</h3><p class="role">DevOps Engineer</p><ul>
+        <li>Built a monitoring API with automated alerts that cut the effort of finding and escalating issues by 80%.</li></ul></div></article>
+      <article class="job"><p class="when">2014 to 2016</p><div><h3>Infosys</h3><p class="role">Senior System Engineer</p><ul>
+        <li>Built APIs for an automated ticketing trial and supported live applications.</li></ul></div></article>
     </div>
-  </footer>
+    
+</div></section>
+<section id="skills" class="light" aria-labelledby="sk-h"><div class="wrap">
+  <h2 id="sk-h">Skills</h2>
+  <div class="skillgrid">
+    <div><h3>AI systems</h3><p>Agents, RAG, MCP, context engineering, Claude SDK, Claude Code, Gemini, LangChain</p></div>
+    <div><h3>Architecture</h3><p>System design, client discovery, microservices, event-driven systems, REST APIs, access control</p></div>
+    <div><h3>Backend</h3><p>Python, FastAPI, Flask, Django, Node.js, Go</p></div>
+    <div><h3>Data</h3><p>SQL, PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ, Celery</p></div>
+    <div><h3>Cloud and operations</h3><p>AWS, Docker, Kubernetes, GitHub Actions, Datadog, Splunk, ELK</p></div>
+    <div><h3>Frontend</h3><p>TypeScript, React, Next.js</p></div>
+  </div>
+  <p class="edu"><strong>Education:</strong> B.Tech in Electronics and Communication, BPIT (GGSIPU), Delhi, 2013. <strong>Courses:</strong> Claude Code in Action (Anthropic, 2026), and AI FDE: The Forward Deployed Engineer &amp; Agentic AI Architect (Udemy, 2026).</p>
+</div></section>
+<section id="teaching" class="dark" aria-labelledby="teach-h"><div class="wrap two">
+  <div><h2 id="teach-h">I hire and teach engineers too</h2><p>Over seven years I've run 100+ technical interviews, which led to about ten hires. I've trained about ten teammates at work and another ten engineers from college.</p></div>
+  <div><h3>Back at my old college</h3><ul>
+    <li><strong>Algo-Rush 2026, BPIT.</strong> Judged 20+ projects and mentored final-year developers on architecture.</li>
+    <li><strong>ECE orientation, BPIT.</strong> <a href="https://www.linkedin.com/posts/abhishake-gupta_ece-orientationabrcumabrinduction-batch-activity-7366516044737208321-YD43">Spoke to the incoming batch</a> about building a career in engineering.</li></ul></div>
+</div></section>
+<section id="writing" class="light" aria-labelledby="write-h">
+  <div class="wrap two">
+    <div>
+      <h2 id="write-h">Writing</h2>
+      <ul>
+        <li><a href="https://www.linkedin.com/pulse/how-i-built-ai-code-reviewer-never-gets-tired-caught-5-gupta-c0i5c">How I built an AI code reviewer that caught 5 real bugs</a></li>
+        <li><a href="https://www.linkedin.com/pulse/i-got-tired-setting-up-servers-manually-so-automated-everything-2zxxc">I got tired of setting up servers manually, so I automated everything with Ansible</a></li>
+        <li><a href="https://medium.com/@letspython3.x/what-if-i-had-bought-nifty50-every-day-since-year-2000-60b20cb78545">What if I had bought NIFTY50 every day since 2000?</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Open source</h2>
+      <ul>
+        <li><strong>nselib.</strong> A Python library for NSE market data. I've contributed <a href="https://github.com/RuchiTanmay/nselib/pulls?q=is%3Apr+author%3Aabhishakegupta91+is%3Amerged">error handling, logging and documentation</a>.</li>
+        <li><strong>my-workstation-setup.</strong> <a href="https://github.com/abhishakegupta91/my-workstation-setup">Ansible playbooks</a> that set up a full Linux development machine in one command.</li>
+        <li><strong>Stack Overflow.</strong> <a href="https://stackoverflow.com/users/3940406/abhishake-gupta">3,090 reputation</a>, mostly Python and Django.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="end" id="contact">
+  <div class="wrap">
+    <h2>Have a system that's slow, old or hard to change?</h2>
+    <p>Or an AI project that works in the demo but not in production? Tell me about it.</p>
+    <a class="mail" href="mailto:abhishakegupta91@gmail.com">abhishakegupta91@gmail.com</a>
+    <ul>
+      <li><a href="https://www.linkedin.com/in/abhishake-gupta/">LinkedIn</a></li>
+      <li><a href="https://github.com/abhishakegupta91">GitHub</a></li>
+      <li><a href="https://stackoverflow.com/users/3940406/abhishake-gupta">Stack Overflow</a></li>
+      <li><a href="assets/Abhishake-Gupta-Resume.pdf">Resume (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
 
-  <!-- Animations & Interactions -->
-  <style>
-    /* Scroll-reveal base state */
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.55s ease, transform 0.55s ease; }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-    /* Stagger children inside a reveal-group */
-    .reveal-group > * { opacity: 0; transform: translateY(20px); transition: opacity 0.45s ease, transform 0.45s ease; }
-    .reveal-group.visible > *:nth-child(1) { opacity:1;transform:translateY(0);transition-delay:0ms }
-    .reveal-group.visible > *:nth-child(2) { opacity:1;transform:translateY(0);transition-delay:80ms }
-    .reveal-group.visible > *:nth-child(3) { opacity:1;transform:translateY(0);transition-delay:160ms }
-    .reveal-group.visible > *:nth-child(4) { opacity:1;transform:translateY(0);transition-delay:240ms }
-    .reveal-group.visible > *:nth-child(5) { opacity:1;transform:translateY(0);transition-delay:320ms }
-    .reveal-group.visible > *:nth-child(6) { opacity:1;transform:translateY(0);transition-delay:400ms }
-    .reveal-group.visible > *:nth-child(7) { opacity:1;transform:translateY(0);transition-delay:480ms }
-    /* Hero entrance */
-    .hero-text { animation: heroFadeUp 0.8s ease both; }
-    .hero-image { animation: heroFadeUp 0.8s 0.2s ease both; }
-    @keyframes heroFadeUp { from { opacity:0; transform:translateY(32px); } to { opacity:1; transform:translateY(0); } }
-    /* Card hover lift */
-    article, .card-lift { transition: transform 0.2s ease, box-shadow 0.2s ease; }
-    article:hover, .card-lift:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(0,0,0,0.10); }
-    /* Accent underline on section headings */
-    .section-heading::after { content:''; display:block; width:40px; height:3px; background:#06B6D4; border-radius:99px; margin-top:8px; }
-    /* Nav active indicator */
-    nav a { position:relative; }
-    nav a::after { content:''; position:absolute; bottom:-2px; left:0; width:0; height:1px; background:#06B6D4; transition:width 0.2s ease; }
-    nav a:hover::after { width:100%; }
-  </style>
-
-  <!-- Scripts -->
-  <script>
-    // Mobile menu toggle
-    const btn = document.getElementById('mobileMenuBtn');
-    const menu = document.getElementById('mobileMenu');
-    btn.addEventListener('click', () => {
-      const expanded = btn.getAttribute('aria-expanded') === 'true';
-      btn.setAttribute('aria-expanded', !expanded);
-      menu.classList.toggle('hidden');
-    });
-
-    // Dynamic year & experience (from Feb 2014)
-    document.getElementById('current-year').textContent = new Date().getFullYear();
-    const startDate = new Date(2014, 1, 1); // Feb 2014
-    const now = new Date();
-    let years = now.getFullYear() - startDate.getFullYear();
-    let months = now.getMonth() - startDate.getMonth();
-    if (months < 0) { years--; months += 12; }
-    document.getElementById('experience-years').textContent = years;
-    const monthsEl = document.getElementById('experience-months');
-    if (monthsEl) monthsEl.textContent = months;
-
-    // Reveal email on button click
-    const emailBtn = document.getElementById('emailBtn');
-    const emailReveal = document.getElementById('emailReveal');
-    if (emailBtn && emailReveal) {
-      emailBtn.addEventListener('click', () => {
-        emailReveal.classList.toggle('hidden');
-      });
-    }
-
-    const aboutMoreBtn = document.getElementById('aboutMoreBtn');
-    const aboutMore = document.getElementById('aboutMore');
-    if (aboutMoreBtn && aboutMore) {
-      aboutMoreBtn.addEventListener('click', () => {
-        const isHidden = aboutMore.classList.toggle('hidden');
-        aboutMoreBtn.textContent = isHidden ? 'Read more' : 'Read less';
-      });
-    }
-
-    // Scroll-reveal
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.reveal, .reveal-group').forEach(el => observer.observe(el));
-  </script>
-
-  <!-- Favicon -->
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-
-  <!-- Structured Data: Person schema for Google rich results -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Abhishake Gupta",
-    "url": "https://abhishakegupta91.github.io/",
-    "image": "https://abhishakegupta91.github.io/images/ProfilePic.jpeg",
-    "jobTitle": "Staff Engineer · Forward Deployed Engineer",
-    "description": "Staff Engineer and Forward Deployed Engineer with 12+ years building AI-native distributed systems. Embedded across 35+ enterprise clients, delivering 99% latency reductions and org-wide AI engineering standards.",
-    "email": "abhishakegupta91@gmail.com",
-    "sameAs": [
-      "https://www.linkedin.com/in/abhishake-gupta/",
-      "https://github.com/abhishakegupta91/",
-      "https://twitter.com/letspython3x",
-      "https://medium.com/@letspython3.x"
-    ],
-    "knowsAbout": [
-      "Python", "FastAPI", "Flask", "Django", "TypeScript", "React", "Next.js",
-      "LangChain", "RAG", "Claude SDK", "MCP", "AI Agents", "Context Engineering",
-      "Distributed Systems", "Microservices", "AWS", "Docker", "Kubernetes",
-      "Redis", "PostgreSQL", "Kafka", "Algorithmic Trading", "Bloomberg", "Markit",
-      "Forward Deployed Engineering", "AI-native SDLC"
-    ],
-    "alumniOf": {
-      "@type": "EducationalOrganization",
-      "name": "BPIT, Rohini (GGSIPU), Delhi"
-    },
-    "worksFor": {
-      "@type": "Organization",
-      "name": "Checkmate"
-    }
-  }
-  </script>
+<dialog id="d-agent" aria-labelledby="h-agent">
+  <div class="dbody">
+    <form method="dialog"><button class="btn plain" autofocus>Close</button></form>
+    <p class="who">Checkmate</p>
+    <h2 id="h-agent">An agent that turns a tagged ticket into a tested fix</h2>
+    <div class="full" tabindex="0" role="img" aria-label="Architecture diagram: An agent that turns a tagged ticket into a tested fix"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="20" width="130" height="56" rx="3" class="b "/><text x="75.0" y="54.0" class="t ">Tagged ticket</text><rect x="180" y="20" width="130" height="56" rx="3" class="b "/><text x="245.0" y="54.0" class="t ">AWS Lambda</text><rect x="350" y="20" width="130" height="56" rx="3" class="b "/><text x="415.0" y="44.0" class="t ">GitHub</text><text x="415.0" y="64.0" class="t ">Actions</text><rect x="180" y="122" width="300" height="62" rx="3" class="b hot"/><text x="330.0" y="149.0" class="t hot">Claude agent</text><text x="330.0" y="169.0" class="t hot">writes the fix, runs the tests</text><rect x="10" y="125" width="130" height="56" rx="3" class="b "/><text x="75.0" y="159.0" class="t ">Datadog logs</text><rect x="10" y="222" width="130" height="56" rx="3" class="b "/><text x="75.0" y="256.0" class="t ">do-ai-context</text><rect x="180" y="222" width="130" height="56" rx="3" class="b "/><text x="245.0" y="246.0" class="t ">Draft pull</text><text x="245.0" y="266.0" class="t ">request</text><rect x="350" y="222" width="130" height="56" rx="3" class="b "/><text x="415.0" y="246.0" class="t ">Engineer</text><text x="415.0" y="266.0" class="t ">approves</text><rect x="520" y="222" width="110" height="56" rx="3" class="b "/><text x="575.0" y="256.0" class="t ">Live</text><path d="M140 48L176 48" class="l " marker-end="url(#a)"/><path d="M310 48L346 48" class="l " marker-end="url(#a)"/><path d="M415 76L415 118" class="l " marker-end="url(#a)"/><path d="M140 153L176 153" class="l " marker-end="url(#a)"/><path d="M140 250L160 250L160 170L176 170" class="l " marker-end="url(#a)"/><path d="M245 184L245 218" class="l " marker-end="url(#a)"/><path d="M310 250L346 250" class="l " marker-end="url(#a)"/><path d="M480 250L516 250" class="l " marker-end="url(#a)"/></svg></div>
+    <p class="hint">Swipe the diagram sideways to see all of it.</p>
+    <dl><dt>Problem</dt><dd>A production bug could take about a day to go from ticket to fix.</dd><dt>What I built</dt><dd>A Claude agent that starts when an engineer tags a ticket in Linear. It checks the logs and the code, writes a fix, runs the unit tests, opens a draft pull request and tells the team.</dd><dt>Result</dt><dd><strong>36 fixes went in as written and 12 needed minor changes. A tested fix is ready in about 11 minutes.</strong></dd><dt>A choice I made</dt><dd>The agent can only open drafts. An engineer reviews every change before it merges.</dd><dt>Built with</dt><dd>Claude SDK, AWS Lambda, GitHub Actions, Linear, Datadog</dd></dl>
+  </div>
+</dialog>
+<dialog id="d-context" aria-labelledby="h-context">
+  <div class="dbody">
+    <form method="dialog"><button class="btn plain" autofocus>Close</button></form>
+    <p class="who">Checkmate</p>
+    <h2 id="h-context">do-ai-context, the shared brain behind our AI agents</h2>
+    <div class="full" tabindex="0" role="img" aria-label="Architecture diagram: do-ai-context, the shared brain behind our AI agents"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="20" width="180" height="56" rx="3" class="b "/><text x="100.0" y="54.0" class="t ">Which repo holds what</text><rect x="10" y="122" width="180" height="56" rx="3" class="b "/><text x="100.0" y="156.0" class="t ">Coding standards</text><rect x="10" y="224" width="180" height="56" rx="3" class="b "/><text x="100.0" y="248.0" class="t ">Safety hooks for</text><text x="100.0" y="268.0" class="t ">private data</text><rect x="250" y="104" width="150" height="92" rx="3" class="b hot"/><text x="325.0" y="146.0" class="t hot">do-ai-context</text><text x="325.0" y="166.0" class="t hot">one shared source</text><rect x="460" y="50" width="170" height="70" rx="3" class="b "/><text x="545.0" y="81.0" class="t ">Every engineer&#x27;s</text><text x="545.0" y="101.0" class="t ">Claude Code</text><rect x="460" y="180" width="170" height="70" rx="3" class="b "/><text x="545.0" y="221.0" class="t ">The bug-fix agent</text><path d="M190 48L220 48L220 130L246 130" class="l " marker-end="url(#a)"/><path d="M190 150L246 150" class="l " marker-end="url(#a)"/><path d="M190 252L220 252L220 170L246 170" class="l " marker-end="url(#a)"/><path d="M400 130L430 130L430 85L456 85" class="l " marker-end="url(#a)"/><path d="M400 170L430 170L430 215L456 215" class="l " marker-end="url(#a)"/></svg></div>
+    <p class="hint">Swipe the diagram sideways to see all of it.</p>
+    <dl><dt>Problem</dt><dd>The platform spans several repos, and AI tools had no map of which one a task belonged to.</dd><dt>What I built</dt><dd>One shared source that maps which repo and files hold what, and carries our coding standards and safety hooks for private data and secrets.</dd><dt>Result</dt><dd><strong>AI triage takes about 75% fewer steps, and the whole team works from the same rules.</strong></dd><dt>Built with</dt><dd>Claude Code, MCP, Python</dd></dl>
+  </div>
+</dialog>
+<dialog id="d-security" aria-labelledby="h-security">
+  <div class="dbody">
+    <form method="dialog"><button class="btn plain" autofocus>Close</button></form>
+    <p class="who">Checkmate</p>
+    <h2 id="h-security">Security that no new feature can skip by mistake</h2>
+    <div class="full" tabindex="0" role="img" aria-label="Architecture diagram: Security that no new feature can skip by mistake"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="20" width="150" height="56" rx="3" class="b "/><text x="85.0" y="54.0" class="t ">Admin users</text><rect x="10" y="122" width="150" height="56" rx="3" class="b "/><text x="85.0" y="156.0" class="t ">Customers</text><rect x="10" y="224" width="150" height="56" rx="3" class="b "/><text x="85.0" y="258.0" class="t ">Partner webhooks</text><rect x="230" y="64" width="200" height="172" rx="3" class="b hot"/><text x="330.0" y="126.0" class="t hot">Every request checked</text><text x="330.0" y="146.0" class="t hot">Who is asking?</text><text x="330.0" y="166.0" class="t hot">Which brand is it for?</text><text x="330.0" y="186.0" class="t hot">Is it signed?</text><rect x="500" y="114" width="130" height="72" rx="3" class="b "/><text x="565.0" y="146.0" class="t ">Each brand&#x27;s</text><text x="565.0" y="166.0" class="t ">own data</text><path d="M160 48L195 48L195 110L226 110" class="l " marker-end="url(#a)"/><path d="M160 150L226 150" class="l " marker-end="url(#a)"/><path d="M160 252L195 252L195 190L226 190" class="l " marker-end="url(#a)"/><path d="M430 150L496 150" class="l " marker-end="url(#a)"/></svg></div>
+    <p class="hint">Swipe the diagram sideways to see all of it.</p>
+    <dl><dt>Problem</dt><dd>On a shared platform, one weak check in one place can expose every client&#x27;s data.</dd><dt>What I built</dt><dd>A hardening program across the API, admin portal and storefront: brand-level access checks, tokens that stop working when someone leaves or changes a password, two-factor sign-in for admins, strict input checks and signed webhooks.</dd><dt>Result</dt><dd><strong>30+ fixes and 400+ automated tests in about 8 weeks. Audit cycles went from 30+ hours to 6.</strong></dd><dt>A choice I made</dt><dd>The brand check runs in one central place, so a new endpoint is covered from the start.</dd><dt>Built with</dt><dd>Python, OAuth2, JWT, Datadog, AI-assisted code review</dd></dl>
+  </div>
+</dialog>
+<dialog id="d-delivery" aria-labelledby="h-delivery">
+  <div class="dbody">
+    <form method="dialog"><button class="btn plain" autofocus>Close</button></form>
+    <p class="who">Checkmate</p>
+    <h2 id="h-delivery">Advanced delivery with safe failover, so a dropped order isn&#x27;t a lost sale</h2>
+    <div class="full" tabindex="0" role="img" aria-label="Architecture diagram: Advanced delivery with safe failover, so a dropped order isn&#x27;t a lost sale"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="28" width="150" height="72" rx="3" class="b "/><text x="85.0" y="60.0" class="t ">Brand or franchise</text><text x="85.0" y="80.0" class="t ">sets distance fees</text><rect x="10" y="190" width="150" height="72" rx="3" class="b "/><text x="85.0" y="232.0" class="t ">Customer order</text><rect x="210" y="74" width="190" height="152" rx="3" class="b hot"/><text x="305.0" y="126.0" class="t hot">Advanced delivery</text><text x="305.0" y="146.0" class="t hot">prices by distance</text><text x="305.0" y="166.0" class="t hot">asks partners in</text><text x="305.0" y="186.0" class="t hot">priority order</text><g class="prov" data-p="DoorDash"><rect x="480" y="20" width="150" height="56" rx="3" class="b "/><text x="555.0" y="54.0" class="t ">1. DoorDash</text><path d="M400 120L440 120L440 48L476 48" class="l " marker-end="url(#a)"/></g><g class="prov" data-p="Uber Eats"><rect x="480" y="122" width="150" height="56" rx="3" class="b "/><text x="555.0" y="156.0" class="t ">2. Uber Eats</text><path d="M400 150L476 150" class="l " marker-end="url(#a)"/></g><g class="prov" data-p="Relay"><rect x="480" y="224" width="150" height="56" rx="3" class="b "/><text x="555.0" y="258.0" class="t ">3. Relay</text><path d="M400 180L440 180L440 252L476 252" class="l " marker-end="url(#a)"/></g><path d="M160 64L185 64L185 120L206 120" class="l " marker-end="url(#a)"/><path d="M160 226L185 226L185 180L206 180" class="l " marker-end="url(#a)"/><text x="305" y="262" class="s">One can&#x27;t deliver?</text><text x="305" y="282" class="s">The next is asked.</text></svg></div>
+    <p class="hint">Swipe the diagram sideways to see all of it.</p>
+    <div class="demo" id="failover"><p><strong>Try it.</strong> Have a partner turn the order down and see who is asked next. This is a simplified demo with an example priority order.</p>
+    <div class="actions"><button class="btn plain" type="button" aria-pressed="false" data-down="DoorDash">DoorDash turns it down</button><button class="btn plain" type="button" aria-pressed="false" data-down="Uber Eats">Uber Eats turns it down</button><button class="btn plain" type="button" aria-pressed="false" data-down="Relay">Relay turns it down</button></div>
+    <p role="status" id="route">DoorDash is asked first and takes the order.</p></div>
+    <dl><dt>Problem</dt><dd>Restaurant brands needed control over what delivery costs, and every order a delivery partner dropped was a sale at risk.</dd><dt>What I built</dt><dd>One delivery layer over DoorDash, Uber Eats and Relay. A brand or its franchise sets its own fees by distance tier. If a partner sends a webhook saying it can&#x27;t deliver, safe failover asks the next partner in priority order, so the sale goes through.</dd><dt>Result</dt><dd><strong>Order cancellations are down to 0.43%.</strong></dd><dt>A choice I made</dt><dd>Partners report problems by webhook, so the switch starts as soon as one drops an order.</dd><dt>Built with</dt><dd>Python, Flask, Redis, Celery, webhooks</dd></dl>
+  </div>
+</dialog>
+<dialog id="d-menu" aria-labelledby="h-menu">
+  <div class="dbody">
+    <form method="dialog"><button class="btn plain" autofocus>Close</button></form>
+    <p class="who">Checkmate</p>
+    <h2 id="h-menu">Menu sync, cut from 40 minutes to 3 seconds</h2>
+    <div class="full" tabindex="0" role="img" aria-label="Architecture diagram: Menu sync, cut from 40 minutes to 3 seconds"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="114" width="140" height="72" rx="3" class="b "/><text x="80.0" y="156.0" class="t ">Menu change</text><rect x="220" y="94" width="190" height="112" rx="3" class="b hot"/><text x="315.0" y="146.0" class="t hot">Distributed</text><text x="315.0" y="166.0" class="t hot">Redis cache</text><rect x="480" y="20" width="150" height="50" rx="3" class="b "/><text x="555.0" y="51.0" class="t ">Brand</text><rect x="480" y="90" width="150" height="50" rx="3" class="b "/><text x="555.0" y="121.0" class="t ">Brand</text><rect x="480" y="160" width="150" height="50" rx="3" class="b "/><text x="555.0" y="191.0" class="t ">Brand</text><rect x="480" y="230" width="150" height="50" rx="3" class="b "/><text x="555.0" y="261.0" class="t ">35+ in total</text><path d="M150 150L216 150" class="l " marker-end="url(#a)"/><path d="M410 150L445 150L445 45L476 45" class="l " marker-end="url(#a)"/><path d="M410 150L445 150L445 115L476 115" class="l " marker-end="url(#a)"/><path d="M410 150L445 150L445 185L476 185" class="l " marker-end="url(#a)"/><path d="M410 150L445 150L445 255L476 255" class="l " marker-end="url(#a)"/><text x="315" y="240" class="s">40 min to 3 s</text></svg></div>
+    <p class="hint">Swipe the diagram sideways to see all of it.</p>
+    <dl><dt>Problem</dt><dd>A menu sync took 40 minutes.</dd><dt>What I built</dt><dd>Distributed Redis caching, used across 35+ restaurant brands.</dd><dt>Result</dt><dd><strong>The same sync takes 3 seconds.</strong></dd><dt>Built with</dt><dd>Python, Redis, MySQL</dd></dl>
+  </div>
+</dialog>
+<dialog id="d-nx" aria-labelledby="h-nx">
+  <div class="dbody">
+    <form method="dialog"><button class="btn plain" autofocus>Close</button></form>
+    <p class="who">Personal project</p>
+    <h2 id="h-nx">NX-Trade, my own algo trading platform for Indian markets</h2>
+    <div class="full" tabindex="0" role="img" aria-label="Architecture diagram: NX-Trade, my own algo trading platform for Indian markets"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="30" width="140" height="56" rx="3" class="b "/><text x="80.0" y="64.0" class="t ">Market data</text><rect x="10" y="122" width="140" height="56" rx="3" class="b "/><text x="80.0" y="156.0" class="t ">NSE filings</text><rect x="190" y="122" width="130" height="56" rx="3" class="b "/><text x="255.0" y="146.0" class="t ">Gemini reads</text><text x="255.0" y="166.0" class="t ">the facts</text><rect x="190" y="30" width="130" height="56" rx="3" class="b "/><text x="255.0" y="64.0" class="t ">Signals</text><rect x="360" y="76" width="130" height="56" rx="3" class="b hot"/><text x="425.0" y="110.0" class="t hot">Risk checks</text><rect x="530" y="76" width="100" height="56" rx="3" class="b "/><text x="580.0" y="110.0" class="t ">Orders</text><rect x="190" y="222" width="300" height="56" rx="3" class="b "/><text x="340.0" y="256.0" class="t ">Backtests retire weak strategies</text><path d="M150 58L186 58" class="l " marker-end="url(#a)"/><path d="M150 150L186 150" class="l " marker-end="url(#a)"/><path d="M255 122L255 90" class="l " marker-end="url(#a)"/><path d="M320 58L340 58L340 104L356 104" class="l " marker-end="url(#a)"/><path d="M490 104L526 104" class="l " marker-end="url(#a)"/><path d="M340 222L340 200L170 200L170 72L186 72" class="l d" marker-end="url(#a)"/></svg></div>
+    <p class="hint">Swipe the diagram sideways to see all of it.</p>
+    <dl><dt>Problem</dt><dd>I wanted one system for NSE stocks and options, from raw data to a placed order.</dd><dt>What I built</dt><dd>Four Python services covering data, signals, risk checks and orders, moved out of an earlier monolith. Gemini reads exchange filings and returns structured facts.</dd><dt>Result</dt><dd><strong>4,000+ automated tests. Backtests with trading costs decide which strategies get retired.</strong></dd><dt>What I am working on now</dt><dd>I&#x27;m building a hand-labelled set of filings to measure how often the extracted facts are right, and how often the model makes one up.</dd><dt>Built with</dt><dd>Python, FastAPI, Celery, PostgreSQL, Redis, Next.js, Gemini</dd></dl>
+  </div>
+</dialog>
+<dialog id="d-tax" aria-labelledby="h-tax">
+  <div class="dbody">
+    <form method="dialog"><button class="btn plain" autofocus>Close</button></form>
+    <p class="who">Freelance project</p>
+    <h2 id="h-tax">TaxAstro, a tax firm&#x27;s website and client tools</h2>
+    <div class="full" tabindex="0" role="img" aria-label="Architecture diagram: TaxAstro, a tax firm&#x27;s website and client tools"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="54" width="130" height="56" rx="3" class="b "/><text x="75.0" y="88.0" class="t ">Individuals</text><rect x="10" y="190" width="130" height="56" rx="3" class="b "/><text x="75.0" y="224.0" class="t ">Businesses</text><rect x="210" y="94" width="180" height="112" rx="3" class="b hot"/><text x="300.0" y="146.0" class="t hot">taxastro.in</text><text x="300.0" y="166.0" class="t hot">running on AWS</text><rect x="460" y="14" width="170" height="54" rx="3" class="b "/><text x="545.0" y="47.0" class="t ">Tax calculators</text><rect x="460" y="86" width="170" height="54" rx="3" class="b "/><text x="545.0" y="119.0" class="t ">Client sign-in</text><rect x="460" y="158" width="170" height="54" rx="3" class="b "/><text x="545.0" y="191.0" class="t ">Chat assistant</text><rect x="460" y="230" width="170" height="54" rx="3" class="b "/><text x="545.0" y="263.0" class="t ">Book an advisor</text><path d="M140 82L175 82L175 130L206 130" class="l " marker-end="url(#a)"/><path d="M140 218L175 218L175 170L206 170" class="l " marker-end="url(#a)"/><path d="M390 150L425 150L425 41L456 41" class="l " marker-end="url(#a)"/><path d="M390 150L425 150L425 113L456 113" class="l " marker-end="url(#a)"/><path d="M390 150L425 150L425 185L456 185" class="l " marker-end="url(#a)"/><path d="M390 150L425 150L425 257L456 257" class="l " marker-end="url(#a)"/></svg></div>
+    <p class="hint">Swipe the diagram sideways to see all of it.</p>
+    <dl><dt>Problem</dt><dd>A Delhi tax advisory firm needed one place where people could find services, check their own numbers and reach an advisor.</dd><dt>What I built</dt><dd>The whole product, delivered end to end: service pages, income tax, GST, HRA and SIP calculators, client sign-in, due date reminders and a chat assistant.</dd><dt>Result</dt><dd><strong>Live at taxastro.in and running on AWS.</strong></dd><dt>Runs on</dt><dd>AWS</dd></dl><p class="visit"><a class="btn" href="https://taxastro.in/">Visit taxastro.in</a></p>
+  </div>
+</dialog>
+<dialog id="d-flight" aria-labelledby="h-flight">
+  <div class="dbody">
+    <form method="dialog"><button class="btn plain" autofocus>Close</button></form>
+    <p class="who">Private aviation client</p>
+    <h2 id="h-flight">Flight and crew plans that follow the rules</h2>
+    <div class="full" tabindex="0" role="img" aria-label="Architecture diagram: Flight and crew plans that follow the rules"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="20" width="160" height="56" rx="3" class="b "/><text x="90.0" y="54.0" class="t ">Flight schedule</text><rect x="10" y="122" width="160" height="56" rx="3" class="b "/><text x="90.0" y="156.0" class="t ">Crew</text><rect x="10" y="224" width="160" height="56" rx="3" class="b "/><text x="90.0" y="258.0" class="t ">Aircraft</text><rect x="230" y="84" width="190" height="132" rx="3" class="b hot"/><text x="325.0" y="126.0" class="t hot">Optimization</text><text x="325.0" y="146.0" class="t hot">applies operating</text><text x="325.0" y="166.0" class="t hot">rules, finds a</text><text x="325.0" y="186.0" class="t hot">workable plan</text><rect x="480" y="60" width="150" height="60" rx="3" class="b "/><text x="555.0" y="96.0" class="t ">Flight plan</text><rect x="480" y="180" width="150" height="60" rx="3" class="b "/><text x="555.0" y="216.0" class="t ">Crew plan</text><path d="M170 48L200 48L200 120L226 120" class="l " marker-end="url(#a)"/><path d="M170 150L226 150" class="l " marker-end="url(#a)"/><path d="M170 252L200 252L200 180L226 180" class="l " marker-end="url(#a)"/><path d="M420 130L450 130L450 90L476 90" class="l " marker-end="url(#a)"/><path d="M420 170L450 170L450 210L476 210" class="l " marker-end="url(#a)"/></svg></div>
+    <p class="hint">Swipe the diagram sideways to see all of it.</p>
+    <dl><dt>Problem</dt><dd>A US private aviation operator had to fit flights, crew and aircraft around strict operating rules.</dd><dt>What I built</dt><dd>A Python optimization system, and the data pipelines feeding it, that turns those rules into workable plans.</dd><dt>Result</dt><dd><strong>Lower fuel and operating costs, and less reliance on outside vendors.</strong></dd><dt>Built with</dt><dd>Python, Pandas, Redis, Go, Docker</dd></dl>
+  </div>
+</dialog>
+<dialog id="d-jio" aria-labelledby="h-jio">
+  <div class="dbody">
+    <form method="dialog"><button class="btn plain" autofocus>Close</button></form>
+    <p class="who">Client project</p>
+    <h2 id="h-jio">The first version of the JioMarket seller portal</h2>
+    <div class="full" tabindex="0" role="img" aria-label="Architecture diagram: The first version of the JioMarket seller portal"><svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="54" width="130" height="56" rx="3" class="b "/><text x="75.0" y="88.0" class="t ">Sellers</text><rect x="10" y="190" width="130" height="56" rx="3" class="b "/><text x="75.0" y="224.0" class="t ">Orders</text><rect x="210" y="114" width="130" height="72" rx="3" class="b hot"/><text x="275.0" y="146.0" class="t hot">Kafka</text><text x="275.0" y="166.0" class="t hot">events</text><rect x="400" y="114" width="110" height="72" rx="3" class="b "/><text x="455.0" y="146.0" class="t ">Python</text><text x="455.0" y="166.0" class="t ">services</text><rect x="540" y="54" width="90" height="56" rx="3" class="b "/><text x="585.0" y="88.0" class="t ">Stock</text><rect x="540" y="190" width="90" height="56" rx="3" class="b "/><text x="585.0" y="214.0" class="t ">Order</text><text x="585.0" y="234.0" class="t ">status</text><path d="M140 82L175 82L175 140L206 140" class="l " marker-end="url(#a)"/><path d="M140 218L175 218L175 162L206 162" class="l " marker-end="url(#a)"/><path d="M340 150L396 150" class="l " marker-end="url(#a)"/><path d="M510 140L525 140L525 82L536 82" class="l " marker-end="url(#a)"/><path d="M510 162L525 162L525 218L536 218" class="l " marker-end="url(#a)"/></svg></div>
+    <p class="hint">Swipe the diagram sideways to see all of it.</p>
+    <dl><dt>Problem</dt><dd>Reliance needed a first version of its seller portal, with stock and orders that stay current.</dd><dt>What I built</dt><dd>An event-driven backend that updates inventory and processes orders in real time.</dd><dt>Result</dt><dd><strong>Time to market cut by 50%, in a team of four.</strong></dd><dt>Built with</dt><dd>Python, Sanic, Kafka, Redis, Docker</dd></dl>
+  </div>
+</dialog>
+<script>
+(function(){
+var $=function(s){return document.querySelectorAll(s)},calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var b=document.getElementById('race'),s=document.getElementById('scale');
+b.addEventListener('click',function(){s.classList.remove('running');void s.offsetWidth;s.classList.add('running')});
+$('[data-open]').forEach(function(c){c.addEventListener('click',function(){document.getElementById(c.dataset.open).showModal()})});
+$('dialog').forEach(function(d){d.addEventListener('click',function(e){if(e.target===d)d.close()})});
+var t=document.getElementById('term'),g=document.getElementById('gate'),ab=document.getElementById('approve'),say=document.getElementById('gatesay');
+if(!calm)t.classList.add('play');
+ab.addEventListener('click',function(){
+  if(g.classList.contains('wait')){g.className='done';g.textContent='You approved it. Live.';ab.textContent='Run it again';say.textContent="That's the whole loop."}
+  else{g.className='wait';g.textContent='Waiting for an engineer';ab.textContent='Approve the fix';say.textContent='Nothing merges without this.';t.classList.remove('play');void t.offsetWidth;if(!calm)t.classList.add('play')}
+});
+var f=document.getElementById('failover'),dl=document.getElementById('d-delivery'),ps=dl.querySelectorAll('.prov'),rt=document.getElementById('route');
+function route(){var to=null,down=[];ps.forEach(function(p){var n=p.dataset.p,off=f.querySelector('[data-down="'+n+'"]').getAttribute('aria-pressed')==='true';
+  p.classList.toggle('off',off);p.classList.remove('on');if(off)down.push(n);else if(!to){to=n;p.classList.add('on')}});
+  if(!to){rt.textContent='No partner can take this order. Undo one to continue.';return}
+  rt.textContent=down.length?down.join(' and ')+" can't deliver. "+to+' is asked next and takes the order.':to+' is asked first and takes the order.'}
+f.addEventListener('click',function(e){var x=e.target.closest('[data-down]');if(!x)return;var off=x.getAttribute('aria-pressed')!=='true';x.setAttribute('aria-pressed',off);x.textContent=off?'Undo '+x.dataset.down:x.dataset.down+' turns it down';route();var w=dl.querySelector('.full');w.scrollTo({left:w.scrollWidth,behavior:calm?'auto':'smooth'})});
+route();
+})();
+</script>
 </body>
 </html>
