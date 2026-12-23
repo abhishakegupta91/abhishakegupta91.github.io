@@ -12,6 +12,7 @@ Senior Backend Engineer at Checkmate, working as embedded technical lead for 35+
 
 **Open source**
 
+- [mflib](https://github.com/abhishakegupta91/mflib): my Python library that shows what Indian mutual funds hold, in one table. `pip install mflib`
 - [nselib](https://github.com/RuchiTanmay/nselib/pulls?q=is%3Apr+author%3Aabhishakegupta91+is%3Amerged): contributor, 4 merged pull requests
 - [my-workstation-setup](https://github.com/abhishakegupta91/my-workstation-setup): Ansible playbooks for a full Linux development machine
 

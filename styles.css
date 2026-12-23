@@ -95,6 +95,12 @@ section{padding:clamp(3.5rem,8vw,6rem) 0}
 .res{font-weight:650;color:var(--deep);margin-bottom:1.2rem}
 .go{margin-top:auto;text-decoration:underline;text-underline-offset:.2em}
 .card:hover .go{text-decoration-thickness:3px}
+@media (min-width:68.01rem){
+ .wide{grid-column:1/-1}
+ .wide .card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);grid-template-rows:1fr auto auto auto 1fr;column-gap:2.4rem;padding:0 1.4rem 0 0}
+ .wide .pic{grid-row:1/-1;margin:0;border-bottom:0;border-right:1px solid var(--line);border-radius:6px 0 0 6px}
+ .wide .who{align-self:end}.wide .ttl{font-size:1.6rem}.wide .go{margin:0;align-self:start}
+}
 .b{fill:#fff;stroke:#7d9385;stroke-width:1.5}.b.hot{fill:#0a120d;stroke:#0a120d}
 .t{font:600 15px "Archivo",Arial,sans-serif;fill:#0a120d;text-anchor:middle}.t.hot{fill:#4dff91}
 .s{font:500 14px "Archivo",Arial,sans-serif;fill:#51605a;text-anchor:middle}
