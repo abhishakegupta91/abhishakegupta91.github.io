@@ -8,7 +8,7 @@ Senior Backend Engineer at Checkmate, working as embedded technical lead for 35+
 
 - Built an AI agent that turns a tagged ticket into a tested fix. 48 of 48 pull requests approved and deployed, each ready in about 11 minutes.
 - Cut menu sync from 40 minutes to 3 seconds with distributed Redis caching.
-- Built one delivery layer over three providers, with real-time failover. Order cancellations are down to 0.43%.
+- Built a delivery layer over three partners with safe failover. Failed orders went from 3% to 0.43%.
 
 **Open source**
 
